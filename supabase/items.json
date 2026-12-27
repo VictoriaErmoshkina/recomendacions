@@ -1582,7 +1582,7 @@
 "https://www.instagram.com/p/DY-0l53mgsM/"
 ]
 ],
-"check": true,
+"check": false,
 "countries": [
 "Япония"
 ],
@@ -2611,7 +2611,7 @@
 "https://www.instagram.com/reel/DOd7xFrgb6_/"
 ]
 ],
-"check": true,
+"check": false,
 "countries": [
 "США"
 ],
@@ -2791,7 +2791,7 @@
 "mention": false,
 "ru": "Просточеловек",
 "orig": "",
-"creator": "не установлен",
+"creator": "Яна Климова-Юсупова",
 "genres": [
 "драма"
 ],
@@ -3012,16 +3012,16 @@
 "id": 108,
 "type": "film",
 "mention": true,
-"ru": "Опоздавшая невеста",
+"ru": "Запоздалый жених",
 "orig": "Dagvianebuli sasidzo",
 "creator": "не установлен",
 "genres": [
 "комедия"
 ],
 "wiki": "",
-"year": "1939–1967",
+"year": "1939",
 "ys": 1939,
-"desc": "Грузинская кинокомедия упомянута как винтажный постер, который продают в виде принта.",
+"desc": "Грузинская кинокомедия 1939 года; в посте — «Опоздавшая невеста», продаётся как винтажный постер-принт.",
 "src": [
 [
 "@blackdogshoptbilisi",
@@ -3030,7 +3030,8 @@
 ],
 "check": true,
 "countries": [
-"Грузия"
+"Грузия",
+"СССР"
 ],
 "shot": "",
 "acc": ""
@@ -3056,7 +3057,7 @@
 "https://www.instagram.com/reel/DR6ivcYDKBL/"
 ]
 ],
-"check": true,
+"check": false,
 "countries": [
 "США"
 ],
@@ -3138,7 +3139,7 @@
 "https://www.instagram.com/reel/DT7_as8DBdb/"
 ]
 ],
-"check": true,
+"check": false,
 "countries": [
 "США",
 "Великобритания"
@@ -3372,7 +3373,7 @@
 },
 {
 "id": 121,
-"type": "film",
+"type": "series",
 "mention": true,
 "ru": "Пингвины моей мамы",
 "orig": "",
@@ -3391,7 +3392,7 @@
 "https://www.instagram.com/reel/DQhSTs8DAt5/"
 ]
 ],
-"check": true,
+"check": false,
 "countries": [
 "Россия"
 ],
@@ -3628,13 +3629,13 @@
 "mention": true,
 "ru": "Крик",
 "orig": "Scream",
-"creator": "не установлен",
+"creator": "Уэс Крэйвен",
 "genres": [
 "ужасы"
 ],
 "wiki": "en:Scream (1996 film)",
-"year": null,
-"ys": null,
+"year": "1996",
+"ys": 1996,
 "desc": "Постер фильма виден на стене в видео о виниле.",
 "src": [
 [
@@ -4086,7 +4087,7 @@
 "https://www.instagram.com/reel/DZnC8meNbvO/"
 ]
 ],
-"check": true,
+"check": false,
 "countries": [
 "СССР"
 ],
@@ -4928,7 +4929,7 @@
 "https://www.instagram.com/reel/DZnC8meNbvO/"
 ]
 ],
-"check": true,
+"check": false,
 "countries": [
 "Россия"
 ],
@@ -5122,7 +5123,7 @@
 "https://www.instagram.com/reel/Dak8mMMt35t/"
 ]
 ],
-"check": true,
+"check": false,
 "countries": [
 "США"
 ],
@@ -6698,7 +6699,7 @@
 "https://www.instagram.com/p/CQTk3jUAP65/"
 ]
 ],
-"check": true,
+"check": false,
 "countries": [
 "Франция"
 ],
@@ -7161,8 +7162,8 @@
 "религия"
 ],
 "wiki": "",
-"year": null,
-"ys": null,
+"year": "I век",
+"ys": 70,
 "desc": "Упомянуто как учение о любви к ближнему в разговоре о служении людям.",
 "src": [
 [
@@ -7416,7 +7417,7 @@
 "https://www.instagram.com/reel/DMXzYmdsYyS/"
 ]
 ],
-"check": true,
+"check": false,
 "countries": [
 "Дания",
 "Швеция"
@@ -7514,14 +7515,14 @@
 "mention": false,
 "ru": "Слон",
 "orig": "The Elephant",
-"creator": "не установлен",
+"creator": "Патрик Макхейл, Иэн Джонс-Куорти, Ребекка Шугар, Пендлтон Уорд",
 "genres": [
 "анимация"
 ],
 "wiki": "",
 "year": "2025",
 "ys": 2025,
-"desc": "Автор настоятельно рекомендует новый анимационный сериал и называет его шедевром.",
+"desc": "Анимационный спецвыпуск Adult Swim из трёх актов; автор называет его шедевром.",
 "src": [
 [
 "@llissttvva",
@@ -7696,7 +7697,7 @@
 "https://www.instagram.com/reel/DMXzYmdsYyS/"
 ]
 ],
-"check": true,
+"check": false,
 "countries": [
 "США"
 ],
@@ -7724,7 +7725,7 @@
 "https://www.instagram.com/reel/DMXzYmdsYyS/"
 ]
 ],
-"check": true,
+"check": false,
 "countries": [
 "США"
 ],
@@ -7835,7 +7836,7 @@
 "https://www.instagram.com/reel/DQhSTs8DAt5/"
 ]
 ],
-"check": true,
+"check": false,
 "countries": [
 "Россия"
 ],
@@ -7890,7 +7891,7 @@
 "https://www.instagram.com/reel/DMPK81szPBO/"
 ]
 ],
-"check": true,
+"check": false,
 "countries": [
 "Япония"
 ],
@@ -7918,7 +7919,7 @@
 "https://www.instagram.com/reel/DMXzYmdsYyS/"
 ]
 ],
-"check": true,
+"check": false,
 "countries": [
 "США"
 ],
@@ -8102,7 +8103,7 @@
 "mention": true,
 "ru": "Сказки о речном береге",
 "orig": "Tales of the Riverbank",
-"creator": "Дэвид Ферраби",
+"creator": "Дэвид Эллисон, Пол Сазерленд",
 "genres": [
 "детская"
 ],
@@ -8116,9 +8117,10 @@
 "https://www.instagram.com/reel/DUBhihLCDM8/"
 ]
 ],
-"check": true,
+"check": false,
 "countries": [
-"Великобритания"
+"Великобритания",
+"Канада"
 ],
 "shot": "",
 "acc": ""
@@ -8143,7 +8145,7 @@
 "https://www.instagram.com/reel/DWWxcAcDMEY/"
 ]
 ],
-"check": true,
+"check": false,
 "countries": [
 "Великобритания"
 ],
@@ -8241,12 +8243,12 @@
 "mention": true,
 "ru": "Жил-был хомяк",
 "orig": "Once Upon a Hamster",
-"creator": "не установлен",
+"creator": "Дэвид Эллисон, Пол Сазерленд",
 "genres": [
 "детская"
 ],
 "wiki": "en:Once Upon a Hamster",
-"year": "1995",
+"year": "1995–1998",
 "ys": 1995,
 "desc": "Ностальгическая публикация заставки детского телесериала в русском дубляже.",
 "src": [
@@ -8257,7 +8259,7 @@
 ],
 "check": false,
 "countries": [
-"Великобритания"
+"Канада"
 ],
 "shot": "",
 "acc": ""
@@ -8999,8 +9001,8 @@
 "классика"
 ],
 "wiki": "",
-"year": null,
-"ys": null,
+"year": "эпос, записан в 1873",
+"ys": 1873,
 "desc": "Из подборки армянских книг на Medium.",
 "src": [],
 "check": false,
@@ -10284,14 +10286,14 @@
 "type": "book",
 "mention": false,
 "ru": "Дизайн. Всемирная история",
-"orig": "Design: The History of Design",
-"creator": "Э. Вилхайд, П. Спарк, Д. Уилхайд",
+"orig": "Design: The Whole Story",
+"creator": "под ред. Элизабет Вилхайд",
 "genres": [
 "дизайн"
 ],
 "wiki": "",
-"year": null,
-"ys": null,
+"year": "2016",
+"ys": 2016,
 "desc": "Из «базы» Артёма Оганяна по дизайну интерьеров.",
 "src": [],
 "check": false,
@@ -11257,14 +11259,14 @@
 "type": "book",
 "mention": false,
 "ru": "Страницы моей жизни",
-"orig": "",
+"orig": "Avec mon meilleur souvenir",
 "creator": "Франсуаза Саган",
 "genres": [
 "мемуары"
 ],
 "wiki": "",
-"year": null,
-"ys": null,
+"year": "1984",
+"ys": 1984,
 "desc": "Подборка «Испытать прилив чувств».",
 "src": [],
 "check": false,
@@ -11420,8 +11422,8 @@
 "нон-фикшн"
 ],
 "wiki": "",
-"year": null,
-"ys": null,
+"year": "1998",
+"ys": 1998,
 "desc": "Подборка «Узнать новое».",
 "src": [],
 "check": false,
@@ -11577,8 +11579,8 @@
 "пьеса"
 ],
 "wiki": "",
-"year": null,
-"ys": null,
+"year": "1984",
+"ys": 1984,
 "desc": "Подборка «Отвлечься перед сном».",
 "src": [],
 "check": false,
@@ -12204,17 +12206,19 @@
 "mention": false,
 "ru": "Книга одиночеств",
 "orig": "",
-"creator": "не установлен",
+"creator": "Макс Фрай, Линор Горалик",
 "genres": [
 "проза"
 ],
 "wiki": "",
-"year": null,
-"ys": null,
+"year": "2002",
+"ys": 2002,
 "desc": "Из списка любимых книг Дани.",
 "src": [],
 "check": false,
-"countries": [],
+"countries": [
+"Россия"
+],
 "shot": "Книги/IMG_1818",
 "acc": "Даня"
 },
@@ -14871,19 +14875,21 @@
 "type": "book",
 "mention": false,
 "ru": "Тело дрянь",
-"orig": "",
-"creator": "не установлен",
+"orig": "Gross Anatomy",
+"creator": "Мара Олтман",
 "genres": [
 "нон-фикшн",
 "феминизм"
 ],
 "wiki": "",
-"year": null,
-"ys": null,
+"year": "2018",
+"ys": 2018,
 "desc": "Из комментариев: «уморительная и шикарная».",
 "src": [],
 "check": false,
-"countries": [],
+"countries": [
+"США"
+],
 "shot": "Книги/IMG_6125",
 "acc": ""
 },
@@ -17664,7 +17670,7 @@
 "mention": false,
 "ru": "Два холма",
 "orig": "",
-"creator": "не установлен",
+"creator": "Дмитрий Грибанов",
 "genres": [
 "комедия",
 "фантастика"
@@ -20161,7 +20167,7 @@
 "mention": false,
 "ru": "Котики",
 "orig": "",
-"creator": "не установлен",
+"creator": "Дмитрий Петрунь",
 "genres": [
 "комедия"
 ],
@@ -20707,14 +20713,14 @@
 "mention": false,
 "ru": "Остров",
 "orig": "L'Île aux 30 cercueils",
-"creator": "не установлен",
+"creator": "Эльза Марпо, Флоран Мейер",
 "genres": [
 "детектив",
 "триллер"
 ],
 "wiki": "",
-"year": "2019",
-"ys": 2019,
+"year": "2022",
+"ys": 2022,
 "desc": "Подборка детективных сериалов и фильмов.",
 "src": [],
 "check": false,
@@ -21074,17 +21080,19 @@
 "mention": false,
 "ru": "Невыученный урок 14/41",
 "orig": "",
-"creator": "не установлен",
+"creator": "Нина Ведмицкая",
 "genres": [
 "документальный"
 ],
 "wiki": "",
-"year": null,
-"ys": null,
+"year": "2016",
+"ys": 2016,
 "desc": "Нашла один. Такой, что правда зацепил.",
 "src": [],
 "check": false,
-"countries": [],
+"countries": [
+"Россия"
+],
 "shot": "Фильмы/IMG_5536",
 "acc": ""
 },
@@ -21094,7 +21102,7 @@
 "mention": false,
 "ru": "Похитители книг",
 "orig": "",
-"creator": "не установлен",
+"creator": "Леонид Рыбаков",
 "genres": [
 "комедия",
 "приключения"
@@ -21407,8 +21415,8 @@
 "type": "film",
 "mention": false,
 "ru": "День психа",
-"orig": "",
-"creator": "не установлен",
+"orig": "Dzień świra",
+"creator": "Марек Котерский",
 "genres": [
 "драма"
 ],
@@ -21419,7 +21427,7 @@
 "src": [],
 "check": false,
 "countries": [
-"Россия"
+"Польша"
 ],
 "shot": "Фильмы/IMG_1815",
 "acc": "Даня"
@@ -22522,7 +22530,7 @@
 "mention": false,
 "ru": "Кокки — бегущий доктор",
 "orig": "",
-"creator": "не установлен",
+"creator": "Светлана Баскова",
 "genres": [
 "драма"
 ],
@@ -22976,7 +22984,7 @@
 "mention": false,
 "ru": "Ровесник",
 "orig": "",
-"creator": "не установлен",
+"creator": "Фёдор Кудрявцев",
 "genres": [
 "драма"
 ],
@@ -22985,7 +22993,7 @@
 "ys": 2025,
 "desc": "«Фильм лета» — очень понравился.",
 "src": [],
-"check": true,
+"check": false,
 "countries": [
 "Россия"
 ],
