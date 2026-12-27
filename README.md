@@ -5,7 +5,7 @@
 ## Архитектура
 
 ```
-GitHub ──► GitHub Pages (статичный public/, деплой через Actions)
+GitHub ──► GitHub Pages (сборка Vite → dist/, деплой через Actions)
             (или Docker: nginx — Railway / любой хостинг)
                     │  отдаёт страницу
                     ▼
@@ -13,16 +13,24 @@ GitHub ──► GitHub Pages (статичный public/, деплой чере
                     └──────► Википедия / Open Library (поиск обложек)
 ```
 
-- **Фронт** — один файл `public/index.html`, без сборки и фреймворков.
+- **Фронт** — React 19 + TypeScript + Vite, стили на Tailwind CSS 4, компоненты [shadcn/ui](https://ui.shadcn.com) (Radix). Тёмная тема включается по системной настройке.
 - **Данные** — таблица `items` в Supabase. Фронт читает её через REST API с публичным `anon`-ключом. Запись разрешена только из дашборда Supabase (RLS: всем только `select`).
-- **Конфиг** — при старте контейнера скрипт `docker/40-config-js.sh` пишет `config.js` из переменных `SUPABASE_URL` и `SUPABASE_ANON_KEY`. Для GitHub Pages `public/config.js` лежит в репозитории: anon-ключ публичный и даёт только чтение.
+- **Конфиг** — при старте контейнера скрипт `docker/40-config-js.sh` пишет `config.js` из переменных `SUPABASE_URL` и `SUPABASE_ANON_KEY`. Он не попадает в бандл и читается в рантайме, поэтому один и тот же образ работает с любым проектом Supabase. Для GitHub Pages `public/config.js` лежит в репозитории: anon-ключ публичный и даёт только чтение.
 - **Обложки** ищутся в браузере и кешируются в `localStorage`. Чтобы задать обложку вручную, заполните поле `cover_url`.
 
 ## Структура
 
 ```
-public/index.html            страница
-public/config.js             заглушка для локального запуска (в .gitignore)
+index.html                   точка входа Vite
+src/App.tsx                  каталог: загрузка, фасеты, фильтрация
+src/components/              шапка, панель фильтров, жанры, карточка, обложка
+src/components/ui/           компоненты shadcn/ui (добавлять: npx shadcn@latest add <имя>)
+src/lib/items.ts             типы записи, нормализация строки из Supabase
+src/lib/filters.ts           фильтры и сортировки (чистые функции)
+src/lib/covers.ts            поиск обложек и кэш в localStorage
+src/lib/api.ts, config.ts    чтение таблицы items, конфиг из config.js / VITE_*
+src/hooks/                   useItems, useFilters (сохраняются в localStorage), useCover
+public/config.js             публичный конфиг для GitHub Pages
 supabase/schema.sql          таблица, индексы, RLS
 supabase/seed.sql            931 запись (можно запускать повторно)
 supabase/items.json          те же данные в JSON — резервная копия
@@ -56,7 +64,16 @@ Dockerfile, railway.json, .env.example
 
 > На бесплатном плане проект засыпает после недели без активности. Разбудить его можно кнопкой **Resume project** в дашборде.
 
-### 2. Локально в Docker
+### 2. Локальная разработка
+```bash
+npm install
+npm run dev       # http://localhost:5173, данные берутся из public/config.js
+npm run build     # проверка типов и сборка в dist/
+npm run lint
+```
+Чтобы указать другой проект Supabase, не трогая `public/config.js`, очистите в нём значения и задайте `VITE_SUPABASE_URL` и `VITE_SUPABASE_ANON_KEY` в `.env.local`.
+
+### 2а. Локально в Docker
 ```bash
 cp .env.example .env   # вставьте URL и anon-ключ
 docker build -t saved-library .
@@ -73,7 +90,7 @@ git push -u origin main
 ```
 
 ### 4. GitHub Pages (используется сейчас)
-Workflow `.github/workflows/pages.yml` публикует папку `public/` при каждом пуше в `main`.
+Workflow `.github/workflows/pages.yml` собирает проект (`npm ci && npm run build`) и публикует `dist/` при каждом пуше в `main`. Пути в сборке относительные (`base: './'`), поэтому сайт работает в подкаталоге `/recomendacions/`.
 Адрес: https://victoriaermoshkina.github.io/recomendacions/
 
 ### 5. Railway (запасной вариант, нужен платный план)
