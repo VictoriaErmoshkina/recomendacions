@@ -5,7 +5,8 @@
 ## Архитектура
 
 ```
-GitHub ──► Railway (Docker: nginx + статичный index.html)
+GitHub ──► GitHub Pages (статичный public/, деплой через Actions)
+            (или Docker: nginx — Railway / любой хостинг)
                     │  отдаёт страницу
                     ▼
                  Браузер ──► Supabase (таблица items, REST, только чтение)
@@ -14,7 +15,7 @@ GitHub ──► Railway (Docker: nginx + статичный index.html)
 
 - **Фронт** — один файл `public/index.html`, без сборки и фреймворков.
 - **Данные** — таблица `items` в Supabase. Фронт читает её через REST API с публичным `anon`-ключом. Запись разрешена только из дашборда Supabase (RLS: всем только `select`).
-- **Конфиг** — при старте контейнера скрипт `docker/40-config-js.sh` пишет `config.js` из переменных `SUPABASE_URL` и `SUPABASE_ANON_KEY`. Ключи не попадают в репозиторий.
+- **Конфиг** — при старте контейнера скрипт `docker/40-config-js.sh` пишет `config.js` из переменных `SUPABASE_URL` и `SUPABASE_ANON_KEY`. Для GitHub Pages `public/config.js` лежит в репозитории: anon-ключ публичный и даёт только чтение.
 - **Обложки** ищутся в браузере и кешируются в `localStorage`. Чтобы задать обложку вручную, заполните поле `cover_url`.
 
 ## Структура
@@ -71,12 +72,16 @@ git remote add origin https://github.com/<логин>/saved-library.git
 git push -u origin main
 ```
 
-### 4. Railway
+### 4. GitHub Pages (используется сейчас)
+Workflow `.github/workflows/pages.yml` публикует папку `public/` при каждом пуше в `main`.
+Адрес: https://victoriaermoshkina.github.io/recomendacions/
+
+### 5. Railway (запасной вариант, нужен платный план)
 1. [railway.com](https://railway.com) → **New Project → Deploy from GitHub repo** → выберите репозиторий. Railway найдёт `Dockerfile` по `railway.json`.
 2. **Variables**: добавьте `SUPABASE_URL` и `SUPABASE_ANON_KEY`.
 3. **Settings → Networking → Generate Domain** — получите публичный адрес.
 
-Бесплатный план Railway не требует карты. Сервис засыпает без трафика и просыпается на первом запросе.
+После пробного периода Railway требует план Hobby (около $5/мес).
 
 ## Как добавлять записи
 Через **Table Editor** в Supabase: новая строка в `items` сразу появится на сайте, пересобирать ничего не нужно.
