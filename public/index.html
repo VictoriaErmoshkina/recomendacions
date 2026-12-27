@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Сохранённое: фильмы, сериалы, книги</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,500;0,700;1,500&family=Inter:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d0e18);--ink:light-dark(#14110f,#ecebf3);--mute:light-dark(#6b6872,#9a98a8);--line:light-dark(#e4e3ea,#262838);--soft:light-dark(#f3f3f7,#171928);--acc:light-dark(#1d2bd8,#8f99ff);--warn:#e8251a}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+header{background:var(--acc);color:#fff;padding:36px 16px 28px}
+header .in,main{max-width:1240px;margin:0 auto}
+h1{font:700 clamp(32px,5vw,52px)/1.05 Spectral,Georgia,serif;margin:0 0 10px}
+header p{margin:0;max-width:66ch;opacity:.88}
+.stats{display:flex;flex-wrap:wrap;gap:8px 28px;margin-top:18px}
+.stats b{font:700 30px/1 Spectral,serif;display:block}
+.stats span{font-size:14px;opacity:.85}
+</style>
+<header><div class="in">
+<h1>Фильмы, сериалы, книги и подкасты из сохранённого</h1>
+<p>Всё, что нашлось в сохранённых публикациях Instagram и в папках со скринами, — с фильтрами по типу, жанру, стране и аккаунту, сортировкой и ссылками на исходные посты.</p>
+<div class="stats" id="stats"></div>
+</div></header>
+
+<style>
+.bar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:12px 16px}
+.bar .in{max-width:1240px;margin:0 auto;display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.tabs{display:flex;gap:4px;background:var(--soft);border-radius:10px;padding:4px}
+.tabs button{border:0;background:none;padding:8px 14px;border-radius:7px;cursor:pointer;min-height:40px;font-weight:500}
+.tabs button[aria-pressed=true]{background:var(--bg);color:var(--acc);box-shadow:0 1px 3px #0002}
+.tabs small{color:var(--mute);margin-left:4px}
+#q{flex:1 1 220px;padding:9px 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);font-size:16px;min-height:44px}
+select{padding:9px 10px;border:1px solid var(--line);border-radius:10px;background:var(--bg);min-height:44px;font-size:16px}
+label.chk{display:flex;gap:6px;align-items:center;font-size:14px;color:var(--mute);cursor:pointer}
+label.chk input{width:18px;height:18px;accent-color:var(--acc)}
+.genres{max-width:1240px;margin:0 auto;padding:14px 16px 0;display:flex;flex-wrap:wrap;gap:6px}
+.genres button{border:1px solid var(--line);background:none;border-radius:999px;padding:5px 12px;cursor:pointer;font-size:14px;min-height:34px}
+.genres button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.genres button small{color:var(--mute);margin-left:3px}
+.genres button[aria-pressed=true] small{color:inherit;opacity:.7}
+.genres .clear{border-style:dashed;color:var(--acc)}
+.found{max-width:1240px;margin:0 auto;padding:12px 16px 0;color:var(--mute);font-size:14px}
+</style>
+<div class="bar"><div class="in">
+  <div class="tabs" id="tabs" role="group" aria-label="Тип"></div>
+  <div class="srow"><input id="q" type="search" placeholder="Поиск: название, автор, страна" aria-label="Поиск"><button id="fbtn" type="button" aria-expanded="false" aria-controls="more">Фильтры<span id="fcnt"></span></button></div>
+  <div class="more" id="more"><select id="sort" aria-label="Сортировка">
+    <option value="year-desc">Год: сначала новые</option>
+    <option value="year-asc">Год: сначала старые</option>
+    <option value="title">Название: А → Я</option>
+    <option value="title-desc">Название: Я → А</option>
+    <option value="creator">Режиссёр / автор: А → Я</option>
+  </select>
+  <select id="country" aria-label="Страна"></select>
+  <select id="acc" aria-label="Аккаунт"></select>
+  <label class="chk"><input type="checkbox" id="recOnly"> только рекомендации</label></div>
+</div></div>
+<div class="genres" id="genres"></div>
+<div class="found" id="found"></div>
+
+<style>
+main{padding:16px 16px 60px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:26px 18px}
+.card{display:flex;flex-direction:column}
+.cover{position:relative;aspect-ratio:2/3;border-radius:6px;overflow:hidden;background:var(--soft);box-shadow:0 1px 2px #0002,0 6px 18px -8px #0004}
+.cover img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .4s}
+.cover img.on{opacity:1}
+.cover.has .ph,.cover.has .tag{display:none}
+.ph{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:space-between;padding:40px 14px 16px;color:#fff}
+.ph .t{font:700 21px/1.1 Spectral,serif;overflow-wrap:break-word;hyphens:auto}
+.ph .o{font:italic 500 14px/1.2 Spectral,serif;opacity:.8;margin-top:6px}
+.ph .c{font-size:12px;opacity:.85}
+.tag{position:absolute;top:8px;left:8px;background:#000a;color:#fff;font-size:12px;padding:2px 8px;border-radius:4px;backdrop-filter:blur(4px)}
+.warn{position:absolute;top:8px;right:8px;background:var(--warn);color:#fff;font-size:12px;padding:2px 7px;border-radius:4px}
+.card h3{font:700 19px/1.15 Spectral,serif;margin:12px 0 2px}
+.card h3 i{font-weight:500;color:var(--mute);font-size:16px}
+.meta{font-size:14px;color:var(--mute)}
+.meta b{color:var(--ink);font-weight:500}
+.g{display:flex;flex-wrap:wrap;gap:4px;margin:7px 0 0}
+.g span{font-size:12px;background:var(--soft);border-radius:4px;padding:1px 7px}
+.d{font-size:14px;margin:8px 0 0;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;cursor:pointer}
+.d.open{-webkit-line-clamp:unset}
+.src{margin-top:auto;padding-top:8px;display:flex;flex-wrap:wrap;gap:4px 10px;font-size:14px}
+.src a{color:var(--acc);text-decoration:none;font-weight:500;padding:4px 0}
+.src a:hover{text-decoration:underline}
+.accf{border:0;background:var(--soft);border-radius:4px;font-size:12px;padding:2px 7px;cursor:pointer;color:var(--mute);margin-left:-6px}
+.accf:hover{color:var(--acc)}
+.acct{padding:4px 0;color:var(--ink);font-weight:500}
+.mention{font-size:12px;color:var(--mute);margin-top:6px}
+.empty{padding:60px 0;text-align:center;color:var(--mute)}
+.srow{display:contents}.more{display:contents}#fbtn{display:none}
+.tabs button{white-space:nowrap}
+@media(max-width:640px){
+header{padding:20px 14px 16px}
+h1{font-size:26px;margin:0 0 6px}
+header p{display:none}
+.stats{flex-wrap:nowrap;overflow-x:auto;gap:18px;margin-top:10px;scrollbar-width:none}
+.stats::-webkit-scrollbar{display:none}
+.stats div{flex:none}.stats b{font-size:22px}.stats span{font-size:12px;white-space:nowrap}
+.bar{padding:8px 12px}
+.bar .in{gap:8px}
+.tabs{width:100%;overflow-x:auto;flex-wrap:nowrap;scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+.tabs button{flex:none;padding:7px 11px;min-height:38px;font-size:15px}
+.srow{display:flex;gap:8px;width:100%}
+#q{flex:1;min-width:0;min-height:42px}
+#fbtn{display:block;flex:none;border:1px solid var(--line);background:var(--soft);border-radius:10px;padding:0 12px;min-height:42px;font-size:15px;cursor:pointer}
+#fbtn[aria-expanded=true]{background:var(--ink);color:var(--bg)}
+#fcnt:not(:empty){margin-left:6px;background:var(--acc);color:#fff;border-radius:999px;padding:0 6px;font-size:12px}
+.more{display:none;width:100%;flex-direction:column;gap:8px}
+.bar.open .more{display:flex}
+.more select{width:100%}
+.genres{flex-wrap:nowrap;overflow-x:auto;padding:10px 12px 2px;scrollbar-width:none}
+.genres::-webkit-scrollbar{display:none}
+.genres button{flex:none;white-space:nowrap}
+.genres .clear[data-more]{display:none}
+.found{padding:8px 12px 0}
+main{padding:12px 12px 48px}
+.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 12px}
+.card h3{font-size:16px;margin-top:8px}.card h3 i{font-size:14px}
+.meta{font-size:13px}
+.g span{font-size:11px}
+.d{font-size:13px;-webkit-line-clamp:2}
+.src{font-size:13px}.mention{font-size:11px}
+}
+@media(max-width:340px){.grid{grid-template-columns:minmax(0,1fr)}}
+
+@media(max-width:520px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 12px}.card h3{font-size:17px}.ph .t{font-size:17px}}
+</style>
+<main><div class="grid" id="grid"></div></main>
+
+<script src="config.js"></script>
+<script>
+{
+let D=[];
+const CFG=window.APP_CONFIG||{};
+async function loadData(){
+  if(!CFG.SUPABASE_URL||!CFG.SUPABASE_ANON_KEY) throw new Error('Не заданы SUPABASE_URL и SUPABASE_ANON_KEY');
+  const out=[],step=1000;
+  for(let from=0;;from+=step){
+    const r=await fetch(`${CFG.SUPABASE_URL}/rest/v1/items?select=*&order=id.asc`,{headers:{apikey:CFG.SUPABASE_ANON_KEY,Authorization:`Bearer ${CFG.SUPABASE_ANON_KEY}`,Range:`${from}-${from+step-1}`}});
+    if(!r.ok) throw new Error(`Supabase ответил ${r.status}`);
+    const rows=await r.json(); out.push(...rows); if(rows.length<step) break;
+  }
+  return out.map(x=>({...x,desc:x.descr||'',check:!!x.needs_check,mention:!!x.mention,orig:x.orig||'',acc:x.acc||'',shot:x.shot||'',wiki:x.wiki||'',creator:x.creator||'',genres:x.genres||[],countries:x.countries||[],src:x.src||[]}));
+}
+const TY={film:'Фильм',series:'Сериал',book:'Книга',show:'Шоу/подкаст'};
+const accs=x=>[...new Set([...x.src.map(s=>s[0]),...(x.acc?[x.acc]:[])])];
+const TYP={all:'Все',film:'Фильмы',series:'Сериалы',book:'Книги',show:'Шоу и подкасты'};
+const st={type:'all',genres:new Set(),q:'',sort:'year-desc',rec:false,allG:false,country:'',acc:''};
+try{Object.assign(st,JSON.parse(localStorage.getItem('saved-ui')||'{}'));st.genres=new Set(st.genres||[])}catch(e){}
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $=i=>document.getElementById(i);
+const PAL=['#1d2bd8','#14110f','#7a1f3d','#0e5e5a','#5b3b8c','#8a4b12','#23415f','#3d5a1e','#9a2617','#30343f'];
+const pal=s=>{let h=0;for(const c of s)h=(h*31+c.charCodeAt(0))>>>0;return PAL[h%PAL.length]};
+const full=x=>x.orig&&x.orig!==x.ru?`${x.ru} (${x.orig})`:x.ru;
+const noCreator=c=>!c||/^(не установлен|—|автор поста|автор не указан|составитель)/.test(c);
+
+function stats(){$('stats').innerHTML=['film','series','book','show'].map(t=>`<div><b>${D.filter(x=>x.type===t).length}</b><span>${TYP[t].toLowerCase()}</span></div>`).join('')+`<div><b>${new Set(D.flatMap(x=>x.src.map(s=>s[1]))).size}</b><span>постов-источников</span></div>`+`<div><b>${new Set(D.filter(x=>x.shot).map(x=>x.shot)).size}</b><span>скринов</span></div>`;}
+
+function base(){return D.filter(x=>(st.type==='all'||x.type===st.type)&&(!st.rec||!x.mention))}
+function render(){
+  try{localStorage.setItem('saved-ui',JSON.stringify({...st,genres:[...st.genres]}))}catch(e){}
+  $('tabs').innerHTML=Object.keys(TYP).map(t=>`<button data-t="${t}" aria-pressed="${st.type===t}">${TYP[t]}<small>${t==='all'?D.length:D.filter(x=>x.type===t).length}</small></button>`).join('');
+  const b=base(),cnt={};
+  b.forEach(x=>x.genres.forEach(g=>cnt[g]=(cnt[g]||0)+1));
+  for(const g of [...st.genres]) if(!cnt[g]) st.genres.delete(g);
+  const gs=Object.keys(cnt).sort((a,c)=>cnt[c]-cnt[a]||a.localeCompare(c,'ru'));
+  const LIM=matchMedia('(max-width:640px)').matches?999:14,vis=st.allG?gs:gs.filter((g,i)=>i<LIM||st.genres.has(g));
+  $('genres').innerHTML=vis.map(g=>`<button data-g="${esc(g)}" aria-pressed="${st.genres.has(g)}">${esc(g)}<small>${cnt[g]}</small></button>`).join('')+(gs.length>LIM?`<button class="clear" data-more="1">${st.allG?'свернуть':'ещё жанры ('+(gs.length-LIM)+')'}</button>`:'')+(st.genres.size?'<button class="clear" data-g="">сбросить жанры</button>':'');
+  const cc={};b.forEach(x=>x.countries.forEach(c=>cc[c]=(cc[c]||0)+1));
+  if(st.country&&!cc[st.country])st.country='';
+  $('country').innerHTML='<option value="">Все страны</option>'+Object.keys(cc).sort((a,c)=>cc[c]-cc[a]||a.localeCompare(c,'ru')).map(c=>`<option value="${esc(c)}">${esc(c)} (${cc[c]})</option>`).join('');
+  $('country').value=st.country;
+  const ac={};b.forEach(x=>accs(x).forEach(a=>ac[a]=(ac[a]||0)+1));
+  if(st.acc&&!ac[st.acc])st.acc='';
+  $('acc').innerHTML='<option value="">Все аккаунты</option>'+Object.keys(ac).sort((a,c)=>a.localeCompare(c)).map(a=>`<option value="${esc(a)}">${esc(a)} (${ac[a]})</option>`).join('');
+  $('acc').value=st.acc;
+  const q=st.q.trim().toLowerCase();
+  let r=b.filter(x=>(!st.acc||accs(x).includes(st.acc))&&(!st.country||x.countries.includes(st.country))&&(!st.genres.size||x.genres.some(g=>st.genres.has(g)))&&(!q||(x.ru+' '+x.orig+' '+x.creator+' '+x.countries.join(' ')+' '+x.desc+' '+accs(x).join(' ')+' '+x.shot).toLowerCase().includes(q)));
+  const cmpT=(a,c)=>a.ru.localeCompare(c.ru,'ru');
+  const S={
+    'year-desc':(a,c)=>(a.ys==null)-(c.ys==null)||(c.ys-a.ys)||cmpT(a,c),
+    'year-asc':(a,c)=>(a.ys==null)-(c.ys==null)||(a.ys-c.ys)||cmpT(a,c),
+    'title':cmpT,'title-desc':(a,c)=>cmpT(c,a),
+    'creator':(a,c)=>noCreator(a.creator)-noCreator(c.creator)||a.creator.localeCompare(c.creator,'ru')||cmpT(a,c)};
+  r.sort(S[st.sort]);
+  {const n=(st.acc?1:0)+(st.country?1:0)+(st.rec?1:0)+(st.sort!=='year-desc'?1:0);$('fcnt').textContent=n||''}
+  $('found').textContent=`Показано: ${r.length}`+(st.acc?` · аккаунт: ${st.acc}`:'')+(st.country?` · страна: ${st.country}`:'')+(st.genres.size?` · жанры: ${[...st.genres].join(', ')}`:'');
+  $('grid').innerHTML=r.length?r.map(card).join(''):'<p class="empty">Ничего не найдено — попробуйте убрать часть фильтров.</p>';
+  $('grid').querySelectorAll('.cover').forEach(el=>io.observe(el));
+}
+function card(x){
+  const col=pal(x.ru+x.type);
+  return `<article class="card">
+  <div class="cover" data-id="${x.id}" style="background:${col}">
+
+  </div>
+  <h3>${esc(x.ru)}${x.orig&&x.orig!==x.ru?` <i>(${esc(x.orig)})</i>`:''}</h3>
+  <div class="meta"><b>${esc(x.creator||'—')}</b> · ${esc(x.year||'год не установлен')}${x.countries.length?' · '+esc(x.countries.join(', ')):''}</div>
+  <div class="g">${x.genres.map(g=>`<span>${esc(g)}</span>`).join('')}</div>
+  ${x.desc?`<p class="d" title="Нажмите, чтобы развернуть">${esc(x.desc)}</p>`:''}
+  ${x.mention?'<div class="mention">Проходящее упоминание</div>':''}${x.check?'<div class="mention" style="color:var(--warn)">⚠ В исходном списке помечено как требующее проверки</div>':''}
+  ${x.shot?`<div class="mention">Со скрина: ${esc(x.shot.replace(/:/g,' / '))}</div>`:(x.src.length?'':'<div class="mention">Добавлено вручную, не из сохранёнок</div>')}
+  <div class="src">${x.src.map(([h,u])=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(h)} ↗</a><button class="accf" data-a="${esc(h)}" title="Показать всё из этого аккаунта">все</button>`).join('')}${x.acc&&!x.src.some(s=>s[0]===x.acc)?`<span class="acct">${esc(x.acc)}</span><button class="accf" data-a="${esc(x.acc)}" title="Показать всё из этого аккаунта">все</button>`:''}</div>
+</article>`}
+
+$('tabs').addEventListener('click',e=>{const t=e.target.closest('button');if(t){st.type=t.dataset.t;render()}});
+$('genres').addEventListener('click',e=>{const t=e.target.closest('button');if(!t)return;if(t.dataset.more){st.allG=!st.allG;render();return}const g=t.dataset.g;if(!g)st.genres.clear();else st.genres.has(g)?st.genres.delete(g):st.genres.add(g);render()});
+$('grid').addEventListener('click',e=>{const a=e.target.closest('.accf');if(a){st.acc=a.dataset.a;render();window.scrollTo({top:document.querySelector('.bar').offsetTop});return}const d=e.target.closest('.d');if(d)d.classList.toggle('open')});
+$('q').value=st.q;$('sort').value=st.sort;$('recOnly').checked=st.rec;
+let tm;$('q').addEventListener('input',e=>{clearTimeout(tm);tm=setTimeout(()=>{st.q=e.target.value;render()},150)});
+$('sort').addEventListener('change',e=>{st.sort=e.target.value;render()});
+$('fbtn').addEventListener('click',()=>{const b=document.querySelector('.bar'),o=b.classList.toggle('open');$('fbtn').setAttribute('aria-expanded',o)});
+$('acc').addEventListener('change',e=>{st.acc=e.target.value;render()});
+$('country').addEventListener('change',e=>{st.country=e.target.value;render()});
+$('recOnly').addEventListener('change',e=>{st.rec=e.target.checked;render()});
+
+/* ---------- обложки: Википедия + Open Library, кэш в браузере ---------- */
+const CK='saved-covers-v1';let cache={};
+try{cache=JSON.parse(localStorage.getItem(CK)||'{}')}catch(e){}
+const saveCache=()=>{try{localStorage.setItem(CK,JSON.stringify(cache))}catch(e){}};
+const shown=new Set();
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){io.unobserve(e.target);paint(e.target)}}),{rootMargin:'400px'});
+function paint(el){const u=cache[el.dataset.id];if(!u)return;
+  let img=el.querySelector('img');if(img)return;img=new Image();img.alt='';img.loading='lazy';img.referrerPolicy='no-referrer';
+  img.onload=()=>{img.classList.add('on');el.classList.add('has')};img.onerror=()=>img.remove();img.src=u;el.prepend(img)}
+function repaint(id){document.querySelectorAll(`.cover[data-id="${id}"]`).forEach(paint)}
+const wapi=(lang,p)=>fetch(`https://${lang}.wikipedia.org/w/api.php?`+new URLSearchParams({action:'query',format:'json',origin:'*',formatversion:2,redirects:1,prop:'pageimages',piprop:'thumbnail',pithumbsize:500,pilicense:'any',...p})).then(r=>r.json());
+async function byTitles(lang,items){
+  for(let i=0;i<items.length;i+=40){
+    const part=items.slice(i,i+40);
+    try{
+      const j=await wapi(lang,{titles:part.map(x=>x.t).join('|')});
+      const map={};(j.query.normalized||[]).forEach(n=>map[n.from]=n.to);
+      const red={};(j.query.redirects||[]).forEach(n=>red[n.from]=n.to);
+      const img={};(j.query.pages||[]).forEach(p=>{if(p.thumbnail)img[p.title]=p.thumbnail.source});
+      part.forEach(x=>{let t=map[x.t]||x.t;t=red[t]||t;if(img[t]){cache[x.id]=img[t];repaint(x.id)}});
+    }catch(e){}
+  }
+}
+async function search(x){let err=0;
+  const typeWord={film:'фильм',series:'сериал',book:'книга',show:'шоу'}[x.type];
+  if(x.type==='book'){
+    try{
+      const q=new URLSearchParams({title:x.orig||x.ru,limit:3,fields:'cover_i,title'});
+      if(!noCreator(x.creator))q.set('q',(x.orig||x.ru));
+      const j=await fetch('https://openlibrary.org/search.json?'+new URLSearchParams({title:x.orig||x.ru,limit:3,fields:'cover_i'})).then(r=>r.json());
+      const d=(j.docs||[]).find(d=>d.cover_i);
+      if(d){return `https://covers.openlibrary.org/b/id/${d.cover_i}-M.jpg`}
+    }catch(e){err++}
+  }
+  for(const [lang,q] of [['ru',`${x.ru} ${typeWord} ${x.ys??''}`],['en',`${x.orig||x.ru} ${x.ys??''} ${x.type==='film'?'film':x.type==='series'?'TV series':'book'}`]]){
+    try{
+      const j=await wapi(lang,{generator:'search',gsrsearch:q,gsrlimit:1});
+      const p=(j.query?.pages||[])[0];
+      const key=(lang==='ru'?x.ru:(x.orig||x.ru)).toLowerCase().split(/[\s,.:;!?()«»]+/).filter(w=>w.length>2)[0]||'';
+      if(p&&p.thumbnail&&p.title.toLowerCase().includes(key))return p.thumbnail.source;
+    }catch(e){err++}
+  }
+  return err?null:'';
+}
+async function loadCovers(){
+  const need=D.filter(x=>!(x.id in cache));
+  const en=[],ru=[];
+  need.forEach(x=>{if(x.wiki.startsWith('en:'))en.push({id:x.id,t:x.wiki.slice(3)});else if(x.wiki.startsWith('ru:'))ru.push({id:x.id,t:x.wiki.slice(3)})});
+  await Promise.all([byTitles('en',en),byTitles('ru',ru)]);saveCache();
+  const rest=need.filter(x=>!cache[x.id]&&!x.check&&!/гайд|воркбук|кулинария|религия/.test(x.genres.join()));
+  let k=0;const worker=async()=>{while(k<rest.length){const x=rest[k++];const u=await search(x);if(u!==null)cache[x.id]=u;if(u)repaint(x.id)}};
+  await Promise.all([worker(),worker(),worker(),worker()]);
+  saveCache();
+}
+$('grid').innerHTML='<p class="empty">Загружаю список…</p>';
+loadData().then(rows=>{D=rows;D.forEach(x=>{if(x.cover_url)cache[x.id]=x.cover_url});stats();render();loadCovers()})
+  .catch(e=>{$('grid').innerHTML=`<p class="empty">Не получилось загрузить данные: ${esc(e.message)}</p>`});
+}
+</script>
+</body>
+</html>
