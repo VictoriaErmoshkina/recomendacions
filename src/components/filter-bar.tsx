@@ -1,5 +1,5 @@
 import { useState, type Ref } from "react"
-import { SlidersHorizontal } from "lucide-react"
+import { SearchIcon, SlidersHorizontal } from "lucide-react"
 import { Button } from "@/components/ui/button"
 import { Checkbox } from "@/components/ui/checkbox"
 import { Input } from "@/components/ui/input"
@@ -12,6 +12,8 @@ import { cn } from "@/lib/utils"
 
 /** Radix Select не принимает пустое значение — «все» кодируем отдельным ключом */
 const ALL = "__all"
+
+const control = "h-11! rounded-xl border-0 bg-muted font-semibold dark:bg-muted dark:hover:bg-accent"
 
 interface Props {
   ref?: Ref<HTMLDivElement>
@@ -30,57 +32,58 @@ export function FilterBar({ ref, filters, update, typeCounts, countries, account
   const active = Number(!!acc) + Number(!!country) + Number(filters.rec) + Number(filters.sort !== DEFAULT_SORT)
 
   return (
-    <div ref={ref} className="sticky top-0 z-10 border-b bg-background px-3 py-2 sm:px-4 sm:py-3">
-      <div className="mx-auto flex max-w-[1240px] flex-wrap items-center gap-2 sm:gap-2.5">
+    <div
+      ref={ref}
+      className="sticky top-0 z-10 -mx-4 scroll-mt-0 border-b bg-background/90 px-4 py-3 backdrop-blur-md sm:-mx-10 sm:px-10"
+    >
+      <div className="flex flex-wrap items-center gap-2.5">
         <ToggleGroup
           type="single"
           aria-label="Тип"
           value={filters.type}
           onValueChange={(v) => v && update({ type: v as Filters["type"] })}
-          className="no-scrollbar w-full justify-start overflow-x-auto rounded-[10px] bg-muted p-1 sm:w-auto"
+          className="no-scrollbar w-full justify-start overflow-x-auto rounded-[14px] bg-card p-1 sm:w-auto"
         >
           {(Object.keys(TYPE_PLURAL) as (ItemType | "all")[]).map((t) => (
             <ToggleGroupItem
               key={t}
               value={t}
-              className="h-[38px] flex-none rounded-[7px]! px-3 text-[15px] font-medium hover:bg-transparent data-[state=on]:bg-background data-[state=on]:text-primary data-[state=on]:shadow-sm sm:h-10 sm:px-3.5 sm:text-base"
+              className="h-9 flex-none rounded-[10px]! px-3 text-sm font-bold text-soft hover:bg-transparent hover:text-foreground data-[state=on]:bg-foreground data-[state=on]:text-background sm:px-3.5"
             >
               {TYPE_PLURAL[t]}
-              <small className="text-muted-foreground">{typeCounts[t]}</small>
+              <span className="font-semibold opacity-55">{typeCounts[t]}</span>
             </ToggleGroupItem>
           ))}
         </ToggleGroup>
 
         <div className="flex w-full gap-2 sm:contents">
-          <Input
-            type="search"
-            aria-label="Поиск"
-            placeholder="Поиск: название, автор, страна"
-            value={filters.q}
-            onChange={(e) => update({ q: e.target.value })}
-            className="h-[42px] flex-1 rounded-[10px] text-base sm:h-11 sm:min-w-[220px] md:text-base"
-          />
+          <div className="relative flex-1 sm:min-w-[240px]">
+            <SearchIcon className="pointer-events-none absolute top-1/2 left-3.5 size-4 -translate-y-1/2 text-muted-foreground" />
+            <Input
+              type="search"
+              aria-label="Поиск"
+              placeholder="Поиск: название, автор, страна"
+              value={filters.q}
+              onChange={(e) => update({ q: e.target.value })}
+              className={cn(control, "pl-10 text-base font-medium md:text-sm")}
+            />
+          </div>
           <Button
-            variant={open ? "default" : "outline"}
+            variant="secondary"
             aria-expanded={open}
             aria-controls="more-filters"
             onClick={() => setOpen(!open)}
-            className={cn("h-[42px] rounded-[10px] sm:hidden", open && "bg-foreground text-background hover:bg-foreground/90")}
+            className={cn("h-11 rounded-xl sm:hidden", open && "bg-foreground text-background hover:bg-foreground/90")}
           >
             <SlidersHorizontal />
             Фильтры
-            {active > 0 && (
-              <span className="rounded-full bg-primary px-1.5 text-xs text-primary-foreground">{active}</span>
-            )}
+            {active > 0 && <span className="rounded-full bg-primary px-1.5 text-xs text-primary-foreground">{active}</span>}
           </Button>
         </div>
 
-        <div
-          id="more-filters"
-          className={cn("w-full flex-col gap-2 sm:contents", open ? "flex" : "hidden")}
-        >
+        <div id="more-filters" className={cn("w-full flex-col gap-2 sm:contents", open ? "flex" : "hidden")}>
           <Select value={filters.sort} onValueChange={(v) => update({ sort: v as SortKey })}>
-            <SelectTrigger aria-label="Сортировка" className="h-11! w-full rounded-[10px] sm:w-auto">
+            <SelectTrigger aria-label="Сортировка" className={cn(control, "w-full sm:w-auto")}>
               <SelectValue />
             </SelectTrigger>
             <SelectContent>
@@ -92,24 +95,12 @@ export function FilterBar({ ref, filters, update, typeCounts, countries, account
             </SelectContent>
           </Select>
 
-          <CountSelect
-            label="Страна"
-            allLabel="Все страны"
-            value={country}
-            options={countries}
-            onChange={(v) => update({ country: v })}
-          />
-          <CountSelect
-            label="Аккаунт"
-            allLabel="Все аккаунты"
-            value={acc}
-            options={accounts}
-            onChange={(v) => update({ acc: v })}
-          />
+          <CountSelect label="Страна" allLabel="Все страны" value={country} options={countries} onChange={(v) => update({ country: v })} />
+          <CountSelect label="Аккаунт" allLabel="Все аккаунты" value={acc} options={accounts} onChange={(v) => update({ acc: v })} />
 
-          <div className="flex items-center gap-2">
+          <div className="flex items-center gap-2 px-1.5">
             <Checkbox id="rec-only" checked={filters.rec} onCheckedChange={(v) => update({ rec: v === true })} />
-            <Label htmlFor="rec-only" className="cursor-pointer font-normal text-muted-foreground">
+            <Label htmlFor="rec-only" className="cursor-pointer font-medium text-soft">
               только рекомендации
             </Label>
           </div>
@@ -130,7 +121,7 @@ interface CountSelectProps {
 function CountSelect({ label, allLabel, value, options, onChange }: CountSelectProps) {
   return (
     <Select value={value || ALL} onValueChange={(v) => onChange(v === ALL ? "" : v)}>
-      <SelectTrigger aria-label={label} className="h-11! w-full max-w-full rounded-[10px] sm:w-auto sm:max-w-64">
+      <SelectTrigger aria-label={label} className={cn(control, "w-full max-w-full sm:w-auto sm:max-w-64")}>
         <SelectValue />
       </SelectTrigger>
       <SelectContent className="max-h-80">

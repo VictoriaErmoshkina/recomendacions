@@ -1,121 +1,71 @@
-import { useDeferredValue, useMemo, useRef } from "react"
-import { FilterBar } from "@/components/filter-bar"
-import { GenreChips } from "@/components/genre-chips"
-import { ItemCard } from "@/components/item-card"
+import { useMemo } from "react"
+import { CollectionsSection } from "@/components/collections-section"
+import { FeaturedCollection } from "@/components/featured-collection"
+import { Feed } from "@/components/feed"
 import { SiteHeader } from "@/components/site-header"
+import { Stats, type Stat } from "@/components/stats"
+import { useCatalog, type Catalog } from "@/hooks/use-catalog"
 import { useFilters } from "@/hooks/use-filters"
-import { useItems } from "@/hooks/use-items"
-import { baseItems, byFrequency, countBy, filterItems, sortItems } from "@/lib/filters"
-import { ITEM_TYPES, type Item } from "@/lib/items"
+import { useOpenCollection } from "@/hooks/use-open-collection"
+import { featuredCollection } from "@/lib/collections"
+import { TYPE_FORMS } from "@/lib/items"
 
 export default function App() {
-  const state = useItems()
-  const items = state.status === "ready" ? state.items : []
+  const state = useCatalog()
 
   return (
-    <>
-      <SiteHeader items={items} />
+    <div className="mx-auto max-w-[1280px] px-4 pb-18 sm:px-10">
       {state.status === "ready" ? (
-        <Catalog items={items} />
+        <Page items={state.items} collections={state.collections} />
       ) : (
-        <Empty>
-          {state.status === "loading" ? "Загружаю список…" : `Не получилось загрузить данные: ${state.error}`}
-        </Empty>
+        <>
+          <SiteHeader />
+          <p className="py-15 text-center text-muted-foreground">
+            {state.status === "loading" ? "Загружаю список…" : `Не получилось загрузить данные: ${state.error}`}
+          </p>
+        </>
       )}
-    </>
+    </div>
   )
 }
 
-function Catalog({ items }: { items: Item[] }) {
+function Page({ items, collections }: Catalog) {
   const [filters, update] = useFilters()
-  const barRef = useRef<HTMLDivElement>(null)
-  const q = useDeferredValue(filters.q)
+  const [openId, openCollection] = useOpenCollection()
+  const featured = useMemo(() => featuredCollection(collections), [collections])
 
-  const typeCounts = useMemo(
-    () => ({
-      all: items.length,
-      ...Object.fromEntries(ITEM_TYPES.map((t) => [t, items.filter((x) => x.type === t).length])),
-    }) as Record<(typeof ITEM_TYPES)[number] | "all", number>,
-    [items],
+  const stats = useMemo<Stat[]>(
+    () => [
+      { value: collections.length, forms: ["подборка из постов", "подборки из постов", "подборок из постов"], accent: true },
+      { value: items.filter((x) => x.type === "film").length, forms: TYPE_FORMS.film },
+      { value: items.filter((x) => x.type === "series").length, forms: TYPE_FORMS.series },
+      { value: items.filter((x) => x.type === "book").length, forms: TYPE_FORMS.book },
+      { value: items.filter((x) => x.type === "show").length, forms: ["шоу и подкаст", "шоу и подкаста", "шоу и подкастов"] },
+      { value: new Set(items.filter((x) => x.shot).map((x) => x.shot)).size, forms: ["скрин", "скрина", "скринов"] },
+    ],
+    [items, collections],
   )
 
-  // жанры, страны и аккаунты считаются от записей выбранного типа
-  const { type, rec, sort } = filters
-  const base = useMemo(() => baseItems(items, { type, rec }), [items, type, rec])
-  const facets = useMemo(() => {
-    const genres = countBy(base, (x) => x.genres)
-    const countries = countBy(base, (x) => x.countries)
-    const accounts = countBy(base, (x) => x.accounts)
-    return {
-      genres,
-      countries,
-      accounts,
-      genreList: byFrequency(genres).map((g) => [g, genres.get(g)!] as [string, number]),
-      countryList: byFrequency(countries).map((c) => [c, countries.get(c)!] as [string, number]),
-      accountList: [...accounts.keys()].sort((a, b) => a.localeCompare(b)).map((a) => [a, accounts.get(a)!] as [string, number]),
-    }
-  }, [base])
-
-  // выбор, которого нет среди записей текущего типа, не применяется
-  const genres = useMemo(() => filters.genres.filter((g) => facets.genres.has(g)), [filters.genres, facets])
-  const country = facets.countries.has(filters.country) ? filters.country : ""
-  const acc = facets.accounts.has(filters.acc) ? filters.acc : ""
-
-  const shown = useMemo(
-    () => sortItems(filterItems(base, { acc, country, genres, q }), sort),
-    [base, acc, country, genres, q, sort],
-  )
-
-  const pickAccount = (a: string) => {
-    update({ acc: a })
-    window.scrollTo({ top: barRef.current?.offsetTop ?? 0 })
+  // «все» у аккаунта на карточке — фильтр ленты по этому аккаунту
+  const pickAccount = (acc: string) => {
+    update({ acc })
+    document.getElementById("feed")?.scrollIntoView({ behavior: "smooth", block: "start" })
   }
 
-  const summary = [
-    `Показано: ${shown.length}`,
-    acc && `аккаунт: ${acc}`,
-    country && `страна: ${country}`,
-    genres.length > 0 && `жанры: ${genres.join(", ")}`,
-  ]
-    .filter(Boolean)
-    .join(" · ")
-
   return (
     <>
-      <FilterBar
-        ref={barRef}
-        filters={filters}
-        update={update}
-        typeCounts={typeCounts}
-        countries={facets.countryList}
-        accounts={facets.accountList}
-        country={country}
-        acc={acc}
-      />
-      <GenreChips
-        genres={facets.genreList}
-        selected={genres}
-        expanded={filters.allG}
-        onToggle={(g) => update({ genres: genres.includes(g) ? genres.filter((x) => x !== g) : [...genres, g] })}
-        onClear={() => update({ genres: [] })}
-        onExpand={(allG) => update({ allG })}
-      />
-      <div className="mx-auto max-w-[1240px] px-3 pt-2 text-sm text-muted-foreground sm:px-4 sm:pt-3">{summary}</div>
-      <main className="mx-auto max-w-[1240px] px-3 pt-3 pb-12 sm:px-4 sm:pt-4 sm:pb-[60px]">
-        {shown.length ? (
-          <div className="grid grid-cols-1 gap-x-3 gap-y-5 min-[341px]:grid-cols-2 sm:grid-cols-[repeat(auto-fill,minmax(190px,1fr))] sm:gap-x-[18px] sm:gap-y-[26px]">
-            {shown.map((x) => (
-              <ItemCard key={x.id} item={x} onPickAccount={pickAccount} />
-            ))}
-          </div>
-        ) : (
-          <Empty>Ничего не найдено — попробуйте убрать часть фильтров.</Empty>
-        )}
-      </main>
+      <SiteHeader collections={collections.length} items={items.length} />
+      {featured && <FeaturedCollection collection={featured} onOpen={() => openCollection(featured.id)} />}
+      <Stats stats={stats} />
+      {collections.length > 0 && (
+        <CollectionsSection
+          collections={collections}
+          openId={openId}
+          onOpen={openCollection}
+          onPickAccount={pickAccount}
+        />
+      )}
+      <Feed items={items} filters={filters} update={update} onPickAccount={pickAccount} />
     </>
   )
-}
-
-function Empty({ children }: { children: React.ReactNode }) {
-  return <p className="py-15 text-center text-muted-foreground">{children}</p>
 }

@@ -13,14 +13,14 @@ interface Props {
   onExpand: (expanded: boolean) => void
 }
 
-const chip = "h-[34px] min-w-0 flex-none rounded-full border px-3 text-sm font-normal whitespace-nowrap"
+const chip = "h-8 min-w-0 flex-none rounded-full px-3 text-[13px] font-semibold whitespace-nowrap"
 
 export function GenreChips({ genres, selected, expanded, onToggle, onClear, onExpand }: Props) {
   if (!genres.length) return null
   const hiddenCount = genres.length - DESKTOP_LIMIT
 
   return (
-    <div className="no-scrollbar mx-auto flex max-w-[1240px] gap-1.5 overflow-x-auto px-3 pt-2.5 pb-0.5 sm:flex-wrap sm:px-4 sm:pt-3.5 sm:pb-0">
+    <div className="no-scrollbar -mx-4 flex gap-1.5 overflow-x-auto px-4 pt-4 sm:mx-0 sm:flex-wrap sm:px-0">
       {genres.map(([g, n], i) => {
         const on = selected.includes(g)
         return (
@@ -30,12 +30,12 @@ export function GenreChips({ genres, selected, expanded, onToggle, onClear, onEx
             onPressedChange={() => onToggle(g)}
             className={cn(
               chip,
-              "hover:bg-muted data-[state=on]:border-foreground data-[state=on]:bg-foreground data-[state=on]:text-background",
+              "bg-muted text-soft hover:bg-accent hover:text-foreground data-[state=on]:bg-primary data-[state=on]:text-primary-foreground",
               !expanded && !on && i >= DESKTOP_LIMIT && "sm:hidden",
             )}
           >
             {g}
-            <small className={cn("text-muted-foreground", on && "text-inherit opacity-70")}>{n}</small>
+            <span className="opacity-55">{n}</span>
           </Toggle>
         )
       })}
@@ -43,7 +43,7 @@ export function GenreChips({ genres, selected, expanded, onToggle, onClear, onEx
         <button
           type="button"
           onClick={() => onExpand(!expanded)}
-          className={cn(chip, "hidden cursor-pointer border-dashed text-primary sm:inline-flex sm:items-center")}
+          className={cn(chip, "hidden cursor-pointer border-[1.5px] border-dashed border-input text-primary sm:inline-flex sm:items-center")}
         >
           {expanded ? "свернуть" : `ещё жанры (${hiddenCount})`}
         </button>
@@ -52,7 +52,7 @@ export function GenreChips({ genres, selected, expanded, onToggle, onClear, onEx
         <button
           type="button"
           onClick={onClear}
-          className={cn(chip, "inline-flex cursor-pointer items-center border-dashed text-primary")}
+          className={cn(chip, "inline-flex cursor-pointer items-center border-[1.5px] border-dashed border-input text-primary")}
         >
           сбросить жанры
         </button>

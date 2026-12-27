@@ -91,11 +91,52 @@ export function normalize(x: ItemRow): Item {
 export const noCreator = (c: string) =>
   !c || /^(не установлен|—|автор поста|автор не указан|составитель)/.test(c)
 
-const PALETTE = ["#1d2bd8", "#14110f", "#7a1f3d", "#0e5e5a", "#5b3b8c", "#8a4b12", "#23415f", "#3d5a1e", "#9a2617", "#30343f"]
+/** Пары цветов для градиента-заглушки, пока обложка не найдена */
+const GRADIENTS: [string, string][] = [
+  ["#f5b56b", "#3a1c4a"],
+  ["#5b6cff", "#1a2346"],
+  ["#3f8a6a", "#0e2a20"],
+  ["#d9653b", "#3a160b"],
+  ["#b0456b", "#3a0f20"],
+  ["#2f8fa0", "#0b262b"],
+  ["#c9a23b", "#3a2c0b"],
+  ["#8f3a8f", "#240b24"],
+  ["#9a2617", "#2a0b07"],
+  ["#4a7bd1", "#0f1d3a"],
+  ["#6c6cd9", "#17173a"],
+  ["#4b5563", "#111827"],
+]
 
-/** Стабильный цвет заглушки обложки */
-export function placeholderColor(s: string) {
+/** Стабильный градиент заглушки обложки */
+export function placeholderGradient(s: string) {
   let h = 0
   for (const c of s) h = (h * 31 + c.charCodeAt(0)) >>> 0
-  return PALETTE[h % PALETTE.length]
+  const [from, to] = GRADIENTS[h % GRADIENTS.length]
+  return `linear-gradient(160deg, ${from} 0%, ${to} 100%)`
+}
+
+/** Русское множественное число: plural(3, ["фильм", "фильма", "фильмов"]) → «фильма» */
+export function plural(n: number, [one, few, many]: [string, string, string]) {
+  const m10 = n % 10
+  const m100 = n % 100
+  if (m10 === 1 && m100 !== 11) return one
+  if (m10 >= 2 && m10 <= 4 && (m100 < 10 || m100 >= 20)) return few
+  return many
+}
+
+export const TYPE_FORMS: Record<ItemType, [string, string, string]> = {
+  film: ["фильм", "фильма", "фильмов"],
+  series: ["сериал", "сериала", "сериалов"],
+  book: ["книга", "книги", "книг"],
+  show: ["шоу", "шоу", "шоу"],
+}
+
+/** «11 фильмов · 1 сериал» */
+export function countLabel(items: Item[]) {
+  return ITEM_TYPES.map((t) => {
+    const n = items.filter((x) => x.type === t).length
+    return n ? `${n} ${plural(n, TYPE_FORMS[t])}` : ""
+  })
+    .filter(Boolean)
+    .join(" · ")
 }
