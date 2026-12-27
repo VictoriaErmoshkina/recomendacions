@@ -18769,7 +18769,7 @@
 "wiki": "",
 "year": "2004",
 "ys": 2004,
-"desc": "Трилогия Линклейтера «Перед…».",
+"desc": "Трилогия Линклейтера «Перед…». Также посоветовали в ответах на сторис про французские фильмы.",
 "src": [],
 "check": false,
 "countries": [
@@ -22607,5 +22607,783 @@
 ],
 "shot": "Фильмы/IMG_1815",
 "acc": "Даня"
+},
+{
+"id": 931,
+"type": "book",
+"mention": false,
+"ru": "Клуб убийств по четвергам",
+"orig": "The Thursday Murder Club",
+"creator": "Ричард Осман",
+"genres": [
+"детектив",
+"комедия"
+],
+"wiki": "en:The Thursday Murder Club",
+"year": "2020",
+"ys": 2020,
+"desc": "Серия лёгких комичных детективов; советуют в комментариях как жизнеутверждающее чтение.",
+"src": [],
+"check": false,
+"countries": [
+"Великобритания"
+],
+"shot": "Книги/IMG_1563",
+"acc": "@denisbelovv"
+},
+{
+"id": 932,
+"type": "book",
+"mention": false,
+"ru": "Стоики побеждают",
+"orig": "",
+"creator": "Маркос Васкес",
+"genres": [
+"нон-фикшн",
+"философия"
+],
+"wiki": "",
+"year": null,
+"ys": null,
+"desc": "Книгу советует автор поста в комментариях.",
+"src": [],
+"check": true,
+"countries": [
+"Испания"
+],
+"shot": "Книги/IMG_1563",
+"acc": "@denisbelovv"
+},
+{
+"id": 933,
+"type": "book",
+"mention": false,
+"ru": "Сеньор президент",
+"orig": "El Señor Presidente",
+"creator": "Мигель Анхель Астуриас",
+"genres": [
+"роман",
+"классика"
+],
+"wiki": "en:El Señor Presidente",
+"year": "1946",
+"ys": 1946,
+"desc": "Список классики по регионам мира: Латинская Америка.",
+"src": [],
+"check": false,
+"countries": [
+"Гватемала"
+],
+"shot": "Книги/IMG_6408",
+"acc": ""
+},
+{
+"id": 934,
+"type": "book",
+"mention": false,
+"ru": "Повесть о Гэндзи",
+"orig": "Genji monogatari",
+"creator": "Мурасаки Сикибу",
+"genres": [
+"роман",
+"классика"
+],
+"wiki": "en:The Tale of Genji",
+"year": "XI век",
+"ys": 1008,
+"desc": "Список классики по регионам мира: Восток.",
+"src": [],
+"check": false,
+"countries": [
+"Япония"
+],
+"shot": "Книги/IMG_6408",
+"acc": ""
+},
+{
+"id": 935,
+"type": "book",
+"mention": false,
+"ru": "И пришло разрушение",
+"orig": "Things Fall Apart",
+"creator": "Чинуа Ачебе",
+"genres": [
+"роман",
+"классика"
+],
+"wiki": "en:Things Fall Apart",
+"year": "1958",
+"ys": 1958,
+"desc": "Список классики по регионам мира: Африка.",
+"src": [],
+"check": false,
+"countries": [
+"Нигерия"
+],
+"shot": "Книги/IMG_6408",
+"acc": ""
+},
+{
+"id": 936,
+"type": "book",
+"mention": false,
+"ru": "Смерть и конюший короля",
+"orig": "Death and the King's Horseman",
+"creator": "Воле Шойинка",
+"genres": [
+"пьеса",
+"классика"
+],
+"wiki": "en:Death and the King's Horseman",
+"year": "1975",
+"ys": 1975,
+"desc": "Список классики по регионам мира: Африка.",
+"src": [],
+"check": false,
+"countries": [
+"Нигерия"
+],
+"shot": "Книги/IMG_6408",
+"acc": ""
+},
+{
+"id": 937,
+"type": "book",
+"mention": false,
+"ru": "Рассказы Кэтрин Мэнсфилд",
+"orig": "Short stories",
+"creator": "Кэтрин Мэнсфилд",
+"genres": [
+"рассказы",
+"классика"
+],
+"wiki": "en:Katherine Mansfield",
+"year": "1911–1923",
+"ys": 1911,
+"desc": "Список классики по регионам мира: Австралия и Океания.",
+"src": [],
+"check": false,
+"countries": [
+"Новая Зеландия"
+],
+"shot": "Книги/IMG_6408",
+"acc": ""
+},
+{
+"id": 938,
+"type": "book",
+"mention": false,
+"ru": "Один на один с жизнью",
+"orig": "",
+"creator": "Илья Латыпов",
+"genres": [
+"психология"
+],
+"wiki": "",
+"year": null,
+"ys": null,
+"desc": "Книги для тех, кто тревожится, но пока не готов идти в терапию.",
+"src": [],
+"check": true,
+"countries": [
+"Россия"
+],
+"shot": "Книги/IMG_7943",
+"acc": ""
+},
+{
+"id": 939,
+"type": "book",
+"mention": false,
+"ru": "Свобода от тревоги",
+"orig": "Anxiety Free",
+"creator": "Роберт Лихи",
+"genres": [
+"психология"
+],
+"wiki": "",
+"year": "2009",
+"ys": 2009,
+"desc": "Книги для тех, кто тревожится, но пока не готов идти в терапию.",
+"src": [],
+"check": false,
+"countries": [
+"США"
+],
+"shot": "Книги/IMG_7943",
+"acc": ""
+},
+{
+"id": 940,
+"type": "book",
+"mention": false,
+"ru": "Важные годы",
+"orig": "The Defining Decade",
+"creator": "Мэг Джей",
+"genres": [
+"психология",
+"нон-фикшн"
+],
+"wiki": "en:The Defining Decade",
+"year": "2012",
+"ys": 2012,
+"desc": "Книги для тех, кто тревожится, но пока не готов идти в терапию.",
+"src": [],
+"check": false,
+"countries": [
+"США"
+],
+"shot": "Книги/IMG_7943",
+"acc": ""
+},
+{
+"id": 941,
+"type": "book",
+"mention": false,
+"ru": "Накопительный эффект",
+"orig": "The Compound Effect",
+"creator": "Даррен Харди",
+"genres": [
+"нон-фикшн",
+"саморазвитие"
+],
+"wiki": "",
+"year": "2010",
+"ys": 2010,
+"desc": "Книги для тех, кто тревожится, но пока не готов идти в терапию.",
+"src": [],
+"check": false,
+"countries": [
+"США"
+],
+"shot": "Книги/IMG_7943",
+"acc": ""
+},
+{
+"id": 942,
+"type": "book",
+"mention": false,
+"ru": "Шахерезада и другие истории",
+"orig": "Scheherazade and Other Stories",
+"creator": "не установлен",
+"genres": [
+"рассказы"
+],
+"wiki": "",
+"year": null,
+"ys": null,
+"desc": "Автор видео советует сборник; обложка в стиле ренессансной миниатюры.",
+"src": [],
+"check": true,
+"countries": [],
+"shot": "Музыка/IMG_6492",
+"acc": "@_tamburrello"
+},
+{
+"id": 943,
+"type": "show",
+"mention": false,
+"ru": "Нанетт",
+"orig": "Nanette",
+"creator": "Ханна Гэдсби",
+"genres": [
+"стендап",
+"комедия"
+],
+"wiki": "en:Hannah Gadsby: Nanette",
+"year": "2018",
+"ys": 2018,
+"desc": "Названа величайшим произведением в мире стендапа; смотреть, когда есть ресурс.",
+"src": [],
+"check": false,
+"countries": [
+"Австралия"
+],
+"shot": "Сериалы/IMG_7906",
+"acc": "@bel_mando"
+},
+{
+"id": 944,
+"type": "show",
+"mention": false,
+"ru": "Комикиса",
+"orig": "",
+"creator": "Ариана Лолаева",
+"genres": [
+"стендап",
+"комедия"
+],
+"wiki": "",
+"year": null,
+"ys": null,
+"desc": "Рекомендация комедийного спешла от женщины-комика.",
+"src": [],
+"check": true,
+"countries": [
+"Россия"
+],
+"shot": "Сериалы/IMG_7906",
+"acc": "@bel_mando"
+},
+{
+"id": 945,
+"type": "film",
+"mention": false,
+"ru": "Сентиментальная ценность",
+"orig": "Affeksjonsverdi",
+"creator": "Йоаким Триер",
+"genres": [
+"драма"
+],
+"wiki": "en:Sentimental Value",
+"year": "2025",
+"ys": 2025,
+"desc": "Фильм, после которого «много чувствовала».",
+"src": [],
+"check": false,
+"countries": [
+"Норвегия"
+],
+"shot": "Фильмы/IMG_2800",
+"acc": "@ola_onishchuk"
+},
+{
+"id": 946,
+"type": "film",
+"mention": false,
+"ru": "Мужчина и женщина",
+"orig": "Un homme et une femme",
+"creator": "Клод Лелуш",
+"genres": [
+"мелодрама",
+"драма"
+],
+"wiki": "en:A Man and a Woman",
+"year": "1966",
+"ys": 1966,
+"desc": "База старого французского кино; в кинотеатрах в 4K-реставрации.",
+"src": [],
+"check": false,
+"countries": [
+"Франция"
+],
+"shot": "Фильмы/IMG_5835",
+"acc": "@anevlyaev"
+},
+{
+"id": 947,
+"type": "film",
+"mention": false,
+"ru": "Ровесник",
+"orig": "",
+"creator": "не установлен",
+"genres": [
+"драма"
+],
+"wiki": "",
+"year": "2025",
+"ys": 2025,
+"desc": "«Фильм лета» — очень понравился.",
+"src": [],
+"check": true,
+"countries": [
+"Россия"
+],
+"shot": "Фильмы/IMG_6457",
+"acc": "@_nellimar_"
+},
+{
+"id": 948,
+"type": "film",
+"mention": false,
+"ru": "Скромное обаяние буржуазии",
+"orig": "Le Charme discret de la bourgeoisie",
+"creator": "Луис Бунюэль",
+"genres": [
+"комедия",
+"артхаус"
+],
+"wiki": "en:The Discreet Charm of the Bourgeoisie",
+"year": "1972",
+"ys": 1972,
+"desc": "Ответ на сторис «посоветуйте любимые французские фильмы».",
+"src": [],
+"check": false,
+"countries": [
+"Франция"
+],
+"shot": "Фильмы/IMG_6497",
+"acc": "Ответы на мою сторис"
+},
+{
+"id": 949,
+"type": "film",
+"mention": false,
+"ru": "Полночь в Париже",
+"orig": "Midnight in Paris",
+"creator": "Вуди Аллен",
+"genres": [
+"комедия",
+"фэнтези",
+"мелодрама"
+],
+"wiki": "en:Midnight in Paris",
+"year": "2011",
+"ys": 2011,
+"desc": "Ответ на сторис «посоветуйте любимые французские фильмы».",
+"src": [],
+"check": false,
+"countries": [
+"США",
+"Испания"
+],
+"shot": "Фильмы/IMG_6497",
+"acc": "Ответы на мою сторис"
+},
+{
+"id": 950,
+"type": "film",
+"mention": false,
+"ru": "Воображаемая любовь",
+"orig": "Les Amours imaginaires",
+"creator": "Ксавье Долан",
+"genres": [
+"драма",
+"мелодрама"
+],
+"wiki": "en:Heartbeats (film)",
+"year": "2010",
+"ys": 2010,
+"desc": "Ответ на сторис «посоветуйте любимые французские фильмы».",
+"src": [],
+"check": false,
+"countries": [
+"Канада"
+],
+"shot": "Фильмы/Screenshot 2026-09-05 at 14.34.24",
+"acc": "Ответы на мою сторис"
+},
+{
+"id": 951,
+"type": "series",
+"mention": false,
+"ru": "Эмили в Париже",
+"orig": "Emily in Paris",
+"creator": "Даррен Стар",
+"genres": [
+"комедия",
+"мелодрама"
+],
+"wiki": "en:Emily in Paris",
+"year": "2020",
+"ys": 2020,
+"desc": "Ответ на сторис «посоветуйте любимые французские фильмы». «Вариант для рофла» — посоветовали дважды.",
+"src": [],
+"check": false,
+"countries": [
+"США"
+],
+"shot": "Фильмы/Screenshot 2026-09-05 at 14.34.24",
+"acc": "Ответы на мою сторис"
+},
+{
+"id": 952,
+"type": "film",
+"mention": false,
+"ru": "Мечтатели",
+"orig": "The Dreamers",
+"creator": "Бернардо Бертолуччи",
+"genres": [
+"драма"
+],
+"wiki": "en:The Dreamers (2003 film)",
+"year": "2003",
+"ys": 2003,
+"desc": "Ответ на сторис «посоветуйте любимые французские фильмы». «Много вопросов к фильму, но атмосфера!»",
+"src": [],
+"check": false,
+"countries": [
+"Франция",
+"Италия",
+"Великобритания"
+],
+"shot": "Фильмы/Screenshot 2026-09-05 at 14.37.22",
+"acc": "Ответы на мою сторис"
+},
+{
+"id": 953,
+"type": "film",
+"mention": false,
+"ru": "Ангел-А",
+"orig": "Angel-A",
+"creator": "Люк Бессон",
+"genres": [
+"фэнтези",
+"мелодрама"
+],
+"wiki": "en:Angel-A",
+"year": "2005",
+"ys": 2005,
+"desc": "Ответ на сторис «посоветуйте любимые французские фильмы». Посоветовали дважды.",
+"src": [],
+"check": false,
+"countries": [
+"Франция"
+],
+"shot": "Фильмы/Screenshot 2026-09-05 at 14.38.10",
+"acc": "Ответы на мою сторис"
+},
+{
+"id": 954,
+"type": "film",
+"mention": false,
+"ru": "Бум",
+"orig": "La Boum",
+"creator": "Клод Пиното",
+"genres": [
+"комедия",
+"мелодрама"
+],
+"wiki": "en:La Boum",
+"year": "1980",
+"ys": 1980,
+"desc": "Ответ на сторис «посоветуйте любимые французские фильмы».",
+"src": [],
+"check": false,
+"countries": [
+"Франция"
+],
+"shot": "Фильмы/Screenshot 2026-09-05 at 14.38.34",
+"acc": "Ответы на мою сторис"
+},
+{
+"id": 955,
+"type": "film",
+"mention": false,
+"ru": "Бум 2",
+"orig": "La Boum 2",
+"creator": "Клод Пиното",
+"genres": [
+"комедия",
+"мелодрама"
+],
+"wiki": "en:La Boum 2",
+"year": "1982",
+"ys": 1982,
+"desc": "Ответ на сторис «посоветуйте любимые французские фильмы».",
+"src": [],
+"check": false,
+"countries": [
+"Франция"
+],
+"shot": "Фильмы/Screenshot 2026-09-05 at 14.38.34",
+"acc": "Ответы на мою сторис"
+},
+{
+"id": 956,
+"type": "film",
+"mention": false,
+"ru": "Жизнь в розовом цвете",
+"orig": "La Môme",
+"creator": "Оливье Даан",
+"genres": [
+"драма",
+"биография",
+"музыка"
+],
+"wiki": "en:La Vie en Rose (film)",
+"year": "2007",
+"ys": 2007,
+"desc": "Ответ на сторис «посоветуйте любимые французские фильмы».",
+"src": [],
+"check": false,
+"countries": [
+"Франция"
+],
+"shot": "Фильмы/Screenshot 2026-09-05 at 14.38.40",
+"acc": "Ответы на мою сторис"
+},
+{
+"id": 957,
+"type": "film",
+"mention": false,
+"ru": "Влюбись в меня, если осмелишься",
+"orig": "Jeux d'enfants",
+"creator": "Ян Самюэль",
+"genres": [
+"мелодрама",
+"комедия"
+],
+"wiki": "en:Love Me If You Dare",
+"year": "2003",
+"ys": 2003,
+"desc": "Ответ на сторис «посоветуйте любимые французские фильмы».",
+"src": [],
+"check": false,
+"countries": [
+"Франция"
+],
+"shot": "Фильмы/Screenshot 2026-09-05 at 14.38.40",
+"acc": "Ответы на мою сторис"
+},
+{
+"id": 958,
+"type": "film",
+"mention": false,
+"ru": "Бобро поржаловать!",
+"orig": "Bienvenue chez les Ch'tis",
+"creator": "Дани Бун",
+"genres": [
+"комедия"
+],
+"wiki": "en:Welcome to the Sticks",
+"year": "2008",
+"ys": 2008,
+"desc": "Ответ на сторис «посоветуйте любимые французские фильмы». Посоветовали дважды.",
+"src": [],
+"check": false,
+"countries": [
+"Франция"
+],
+"shot": "Фильмы/Screenshot 2026-09-05 at 14.38.47",
+"acc": "Ответы на мою сторис"
+},
+{
+"id": 959,
+"type": "film",
+"mention": false,
+"ru": "Шоколад",
+"orig": "Chocolat",
+"creator": "Лассе Халльстрём",
+"genres": [
+"мелодрама",
+"драма"
+],
+"wiki": "en:Chocolat (2000 film)",
+"year": "2000",
+"ys": 2000,
+"desc": "Ответ на сторис «посоветуйте любимые французские фильмы».",
+"src": [],
+"check": false,
+"countries": [
+"Великобритания",
+"США"
+],
+"shot": "Фильмы/Screenshot 2026-09-05 at 14.38.53",
+"acc": "Ответы на мою сторис"
+},
+{
+"id": 960,
+"type": "film",
+"mention": false,
+"ru": "8 женщин",
+"orig": "8 femmes",
+"creator": "Франсуа Озон",
+"genres": [
+"комедия",
+"детектив",
+"мюзикл"
+],
+"wiki": "en:8 Women",
+"year": "2002",
+"ys": 2002,
+"desc": "Ответ на сторис «посоветуйте любимые французские фильмы».",
+"src": [],
+"check": false,
+"countries": [
+"Франция"
+],
+"shot": "Фильмы/Screenshot 2026-09-05 at 14.38.53",
+"acc": "Ответы на мою сторис"
+},
+{
+"id": 961,
+"type": "film",
+"mention": false,
+"ru": "Клео от 5 до 7",
+"orig": "Cléo de 5 à 7",
+"creator": "Аньес Варда",
+"genres": [
+"драма"
+],
+"wiki": "en:Cléo from 5 to 7",
+"year": "1962",
+"ys": 1962,
+"desc": "Ответ на сторис «посоветуйте любимые французские фильмы».",
+"src": [],
+"check": false,
+"countries": [
+"Франция"
+],
+"shot": "Фильмы/Screenshot 2026-09-05 at 14.39.06",
+"acc": "Ответы на мою сторис"
+},
+{
+"id": 962,
+"type": "film",
+"mention": false,
+"ru": "Фантомас",
+"orig": "Fantômas",
+"creator": "Андре Юнебель",
+"genres": [
+"комедия",
+"приключения"
+],
+"wiki": "en:Fantômas (1964 film)",
+"year": "1964",
+"ys": 1964,
+"desc": "Ответ на сторис «посоветуйте любимые французские фильмы». «Всё про Фантомаса» — вся трилогия.",
+"src": [],
+"check": false,
+"countries": [
+"Франция"
+],
+"shot": "Фильмы/Screenshot 2026-09-05 at 14.39.06",
+"acc": "Ответы на мою сторис"
+},
+{
+"id": 963,
+"type": "film",
+"mention": false,
+"ru": "ЛОЛ",
+"orig": "LOL (Laughing Out Loud)",
+"creator": "Лиза Азуэлос",
+"genres": [
+"комедия",
+"мелодрама"
+],
+"wiki": "en:LOL (Laughing Out Loud)",
+"year": "2008",
+"ys": 2008,
+"desc": "Ответ на сторис «посоветуйте любимые французские фильмы».",
+"src": [],
+"check": false,
+"countries": [
+"Франция"
+],
+"shot": "Фильмы/Screenshot 2026-09-05 at 14.39.06",
+"acc": "Ответы на мою сторис"
+},
+{
+"id": 964,
+"type": "film",
+"mention": false,
+"ru": "Соседи сверху",
+"orig": "Sentimental",
+"creator": "Сеск Гай",
+"genres": [
+"комедия"
+],
+"wiki": "en:Sentimental (2020 film)",
+"year": "2020",
+"ys": 2020,
+"desc": "Ответ на сторис «посоветуйте любимые французские фильмы». Есть российский ремейк «Тост».",
+"src": [],
+"check": false,
+"countries": [
+"Испания"
+],
+"shot": "Фильмы/Screenshot 2026-09-05 at 14.39.28",
+"acc": "Ответы на мою сторис"
 }
 ]
