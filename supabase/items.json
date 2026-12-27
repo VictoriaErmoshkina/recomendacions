@@ -9731,18 +9731,18 @@
 "ru": "Ветхий Завет",
 "orig": "",
 "creator": "не установлен",
-"genres": [],
+"genres": [
+"религия"
+],
 "wiki": "",
 "year": null,
 "ys": null,
-"desc": "antipa_press",
+"desc": "Подборка для подготовки к Рождеству.",
 "src": [],
 "check": false,
-"countries": [
-"религия"
-],
-"shot": "—",
-"acc": "Книги/IMG_2828"
+"countries": [],
+"shot": "Книги/IMG_2828",
+"acc": "antipa_press"
 },
 {
 "id": 361,
@@ -17825,40 +17825,44 @@
 "ru": "Топлес",
 "orig": "",
 "creator": "не установлен",
-"genres": [],
-"wiki": "",
-"year": null,
-"ys": null,
-"desc": "@aslanzavrumov",
-"src": [],
-"check": false,
-"countries": [
+"genres": [
 "шоу",
 "путешествия"
 ],
-"shot": "Россия",
-"acc": "Шоу:подкасты/IMG_0109"
+"wiki": "",
+"year": null,
+"ys": null,
+"desc": "Из ответов подписчиков: какие шоу смотрите.",
+"src": [],
+"check": false,
+"countries": [
+"Россия"
+],
+"shot": "Шоу:подкасты/IMG_0109",
+"acc": "@aslanzavrumov"
 },
 {
 "id": 721,
 "type": "show",
 "mention": false,
 "ru": "Stephanie Harlowe",
-"orig": "",
+"orig": "Stephanie Harlowe",
 "creator": "Стефани Харлоу",
-"genres": [],
-"wiki": "",
-"year": null,
-"ys": null,
-"desc": "@aslanzavrumov",
-"src": [],
-"check": false,
-"countries": [
+"genres": [
 "шоу",
 "true crime"
 ],
-"shot": "США",
-"acc": "Шоу:подкасты/IMG_0109"
+"wiki": "",
+"year": null,
+"ys": null,
+"desc": "True crime and mystery; из ответов подписчиков.",
+"src": [],
+"check": false,
+"countries": [
+"США"
+],
+"shot": "Шоу:подкасты/IMG_0109",
+"acc": "@aslanzavrumov"
 },
 {
 "id": 722,
@@ -17867,19 +17871,21 @@
 "ru": "…and action, Армен и Фёдор",
 "orig": "",
 "creator": "не установлен",
-"genres": [],
-"wiki": "",
-"year": null,
-"ys": null,
-"desc": "@aslanzavrumov",
-"src": [],
-"check": false,
-"countries": [
+"genres": [
 "шоу",
 "кино"
 ],
-"shot": "Россия",
-"acc": "Шоу:подкасты/IMG_0109"
+"wiki": "",
+"year": null,
+"ys": null,
+"desc": "Из ответов подписчиков.",
+"src": [],
+"check": false,
+"countries": [
+"Россия"
+],
+"shot": "Шоу:подкасты/IMG_0109",
+"acc": "@aslanzavrumov"
 },
 {
 "id": 723,
@@ -17909,40 +17915,42 @@
 "type": "show",
 "mention": false,
 "ru": "vanzai",
-"orig": "",
+"orig": "vanzai",
 "creator": "не установлен",
-"genres": [],
+"genres": [
+"шоу"
+],
 "wiki": "",
 "year": null,
 "ys": null,
-"desc": "@aslanzavrumov",
+"desc": "Из ответов подписчиков.",
 "src": [],
 "check": false,
 "countries": [
-"шоу"
+"Россия"
 ],
-"shot": "Россия",
-"acc": "Шоу:подкасты/IMG_0109"
+"shot": "Шоу:подкасты/IMG_0109",
+"acc": "@aslanzavrumov"
 },
 {
 "id": 725,
 "type": "show",
 "mention": false,
 "ru": "Slow slow cow",
-"orig": "",
+"orig": "Slow slow cow",
 "creator": "не установлен",
-"genres": [],
+"genres": [
+"шоу"
+],
 "wiki": "",
 "year": null,
 "ys": null,
-"desc": "@aslanzavrumov",
+"desc": "Из ответов подписчиков.",
 "src": [],
 "check": false,
-"countries": [
-"шоу"
-],
-"shot": "—",
-"acc": "Шоу:подкасты/IMG_0109"
+"countries": [],
+"shot": "Шоу:подкасты/IMG_0109",
+"acc": "@aslanzavrumov"
 },
 {
 "id": 726,
@@ -17995,42 +18003,44 @@
 "type": "show",
 "mention": false,
 "ru": "Bricks experiments",
-"orig": "",
+"orig": "Bricks experiments",
 "creator": "не установлен",
-"genres": [],
-"wiki": "",
-"year": null,
-"ys": null,
-"desc": "@aslanzavrumov",
-"src": [],
-"check": false,
-"countries": [
+"genres": [
 "шоу",
 "наука"
 ],
-"shot": "—",
-"acc": "Шоу:подкасты/IMG_0109"
+"wiki": "",
+"year": null,
+"ys": null,
+"desc": "Из ответов подписчиков.",
+"src": [],
+"check": false,
+"countries": [],
+"shot": "Шоу:подкасты/IMG_0109",
+"acc": "@aslanzavrumov"
 },
 {
 "id": 729,
 "type": "show",
 "mention": false,
 "ru": "Kara and Nate",
-"orig": "",
+"orig": "Kara and Nate",
 "creator": "не установлен",
-"genres": [],
-"wiki": "",
-"year": null,
-"ys": null,
-"desc": "@aslanzavrumov",
-"src": [],
-"check": false,
-"countries": [
+"genres": [
 "шоу",
 "путешествия"
 ],
-"shot": "США",
-"acc": "Шоу:подкасты/IMG_0110"
+"wiki": "",
+"year": null,
+"ys": null,
+"desc": "Из ответов подписчиков.",
+"src": [],
+"check": false,
+"countries": [
+"США"
+],
+"shot": "Шоу:подкасты/IMG_0110",
+"acc": "@aslanzavrumov"
 },
 {
 "id": 730,
@@ -18086,19 +18096,19 @@
 "ru": "Бушвакер",
 "orig": "Bushwaker",
 "creator": "не установлен",
-"genres": [],
-"wiki": "",
-"year": null,
-"ys": null,
-"desc": "@aslanzavrumov",
-"src": [],
-"check": false,
-"countries": [
+"genres": [
 "шоу",
 "выживание"
 ],
-"shot": "—",
-"acc": "Шоу:подкасты/IMG_0110"
+"wiki": "",
+"year": null,
+"ys": null,
+"desc": "Из ответов подписчиков.",
+"src": [],
+"check": false,
+"countries": [],
+"shot": "Шоу:подкасты/IMG_0110",
+"acc": "@aslanzavrumov"
 },
 {
 "id": 733,
@@ -18173,41 +18183,43 @@
 "type": "show",
 "mention": false,
 "ru": "COLORS",
-"orig": "",
+"orig": "COLORS",
 "creator": "не установлен",
-"genres": [],
-"wiki": "",
-"year": null,
-"ys": null,
-"desc": "@aslanzavrumov",
-"src": [],
-"check": false,
-"countries": [
+"genres": [
 "шоу",
 "музыка"
 ],
-"shot": "Германия",
-"acc": "Шоу:подкасты/IMG_0110"
+"wiki": "",
+"year": null,
+"ys": null,
+"desc": "Из ответов подписчиков.",
+"src": [],
+"check": false,
+"countries": [
+"Германия"
+],
+"shot": "Шоу:подкасты/IMG_0110",
+"acc": "@aslanzavrumov"
 },
 {
 "id": 737,
 "type": "show",
 "mention": false,
 "ru": "Combat Crew",
-"orig": "",
+"orig": "Combat Crew",
 "creator": "не установлен",
-"genres": [],
+"genres": [
+"шоу"
+],
 "wiki": "",
 "year": null,
 "ys": null,
-"desc": "@aslanzavrumov",
+"desc": "Из ответов подписчиков.",
 "src": [],
 "check": false,
-"countries": [
-"шоу"
-],
-"shot": "—",
-"acc": "Шоу:подкасты/IMG_0110"
+"countries": [],
+"shot": "Шоу:подкасты/IMG_0110",
+"acc": "@aslanzavrumov"
 },
 {
 "id": 738,
@@ -18237,20 +18249,20 @@
 "type": "show",
 "mention": false,
 "ru": "Koma Republic",
-"orig": "",
+"orig": "Koma Republic",
 "creator": "не установлен",
-"genres": [],
+"genres": [
+"шоу"
+],
 "wiki": "",
 "year": null,
 "ys": null,
-"desc": "@aslanzavrumov",
+"desc": "Из ответов подписчиков.",
 "src": [],
 "check": false,
-"countries": [
-"шоу"
-],
-"shot": "—",
-"acc": "Шоу:подкасты/IMG_0111"
+"countries": [],
+"shot": "Шоу:подкасты/IMG_0111",
+"acc": "@aslanzavrumov"
 },
 {
 "id": 740,
@@ -18302,59 +18314,63 @@
 "ru": "Open Space",
 "orig": "openspace.series",
 "creator": "не установлен",
-"genres": [],
+"genres": [
+"шоу"
+],
 "wiki": "",
 "year": null,
 "ys": null,
-"desc": "@aslanzavrumov",
+"desc": "Из ответов подписчиков.",
 "src": [],
 "check": false,
-"countries": [
-"шоу"
-],
-"shot": "—",
-"acc": "Шоу:подкасты/IMG_0111"
+"countries": [],
+"shot": "Шоу:подкасты/IMG_0111",
+"acc": "@aslanzavrumov"
 },
 {
 "id": 743,
 "type": "show",
 "mention": false,
 "ru": "Kuji podcast",
-"orig": "",
+"orig": "Kuji podcast",
 "creator": "не установлен",
-"genres": [],
-"wiki": "",
-"year": null,
-"ys": null,
-"desc": "@aslanzavrumov",
-"src": [],
-"check": false,
-"countries": [
+"genres": [
 "подкаст",
 "комедия"
 ],
-"shot": "Россия",
-"acc": "Шоу:подкасты/IMG_0111"
+"wiki": "",
+"year": null,
+"ys": null,
+"desc": "Из ответов подписчиков.",
+"src": [],
+"check": false,
+"countries": [
+"Россия"
+],
+"shot": "Шоу:подкасты/IMG_0111",
+"acc": "@aslanzavrumov"
 },
 {
 "id": 744,
 "type": "show",
 "mention": false,
 "ru": "NPR",
-"orig": "",
+"orig": "NPR",
 "creator": "не установлен",
-"genres": [],
+"genres": [
+"подкаст"
+],
 "wiki": "",
 "year": null,
 "ys": null,
-"desc": "@aslanzavrumov",
+"desc": "Из ответов подписчиков.",
 "src": [],
 "check": false,
 "countries": [
-"подкаст"
+"США"
 ],
-"shot": "США",
-"acc": "Шоу:подкасты/IMG_0111"
+"shot": "Шоу:подкасты/IMG_0111",
+"acc": "@aslanzavrumov"
 },
 {
 "id": 745,
@@ -18406,20 +18422,20 @@
 "type": "show",
 "mention": false,
 "ru": "ALI",
-"orig": "",
+"orig": "ALI",
 "creator": "не установлен",
-"genres": [],
+"genres": [
+"шоу"
+],
 "wiki": "",
 "year": null,
 "ys": null,
-"desc": "@aslanzavrumov",
+"desc": "Из ответов подписчиков.",
 "src": [],
 "check": false,
-"countries": [
-"шоу"
-],
-"shot": "—",
-"acc": "Шоу:подкасты/IMG_0112"
+"countries": [],
+"shot": "Шоу:подкасты/IMG_0112",
+"acc": "@aslanzavrumov"
 },
 {
 "id": 748,
