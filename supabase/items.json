@@ -156,6 +156,10 @@
 [
 "@smzv.pro",
 "https://www.instagram.com/reel/Db_Wv7oRLFX/"
+],
+[
+"@artemgeenko",
+"https://www.instagram.com/reel/DfHlRXwA1V3/"
 ]
 ],
 "check": false,
@@ -241,6 +245,10 @@
 [
 "@artemgeenko",
 "https://www.instagram.com/reel/DQhSTs8DAt5/"
+],
+[
+"@artemgeenko",
+"https://www.instagram.com/reel/DfHlRXwA1V3/"
 ]
 ],
 "check": false,
@@ -1047,6 +1055,10 @@
 [
 "@artemgeenko",
 "https://www.instagram.com/reel/DQhSTs8DAt5/"
+],
+[
+"@artemgeenko",
+"https://www.instagram.com/reel/DfHlRXwA1V3/"
 ]
 ],
 "check": false,
@@ -2359,6 +2371,10 @@
 [
 "@log_vino_va",
 "https://www.instagram.com/reel/DGnULYbts92/"
+],
+[
+"@artemgeenko",
+"https://www.instagram.com/reel/DfHlRXwA1V3/"
 ]
 ],
 "check": false,
@@ -2387,6 +2403,10 @@
 [
 "@log_vino_va",
 "https://www.instagram.com/reel/DGnULYbts92/"
+],
+[
+"@artemgeenko",
+"https://www.instagram.com/reel/DfHlRXwA1V3/"
 ]
 ],
 "check": false,
@@ -2581,6 +2601,10 @@
 [
 "@artemgeenko",
 "https://www.instagram.com/reel/DeUtTZmgwHJ/"
+],
+[
+"@artemgeenko",
+"https://www.instagram.com/reel/DfHlRXwA1V3/"
 ]
 ],
 "check": false,
@@ -3390,6 +3414,10 @@
 [
 "@artemgeenko",
 "https://www.instagram.com/reel/DQhSTs8DAt5/"
+],
+[
+"@artemgeenko",
+"https://www.instagram.com/reel/DfHlRXwA1V3/"
 ]
 ],
 "check": false,
@@ -9761,7 +9789,12 @@
 "year": "1925",
 "ys": 1925,
 "desc": "",
-"src": [],
+"src": [
+[
+"@antipa_press",
+"https://www.instagram.com/p/C0O0YvKI_cF/"
+]
+],
 "check": false,
 "countries": [
 "Великобритания"
@@ -9784,7 +9817,12 @@
 "year": "1952",
 "ys": 1952,
 "desc": "",
-"src": [],
+"src": [
+[
+"@antipa_press",
+"https://www.instagram.com/p/C0O0YvKI_cF/"
+]
+],
 "check": false,
 "countries": [
 "Великобритания"
@@ -9806,7 +9844,12 @@
 "year": "VI в.",
 "ys": 500,
 "desc": "",
-"src": [],
+"src": [
+[
+"@antipa_press",
+"https://www.instagram.com/p/C0O0YvKI_cF/"
+]
+],
 "check": false,
 "countries": [],
 "shot": "Книги/IMG_2831",
@@ -9828,7 +9871,12 @@
 "year": "IV в.",
 "ys": 400,
 "desc": "",
-"src": [],
+"src": [
+[
+"@antipa_press",
+"https://www.instagram.com/p/C0O0YvKI_cF/"
+]
+],
 "check": false,
 "countries": [],
 "shot": "Книги/IMG_2832",
@@ -9849,7 +9897,12 @@
 "year": "1925",
 "ys": 1925,
 "desc": "",
-"src": [],
+"src": [
+[
+"@antipa_press",
+"https://www.instagram.com/p/C0O0YvKI_cF/"
+]
+],
 "check": false,
 "countries": [
 "Россия"
@@ -9871,7 +9924,12 @@
 "year": null,
 "ys": null,
 "desc": "",
-"src": [],
+"src": [
+[
+"@antipa_press",
+"https://www.instagram.com/p/C0O0YvKI_cF/"
+]
+],
 "check": false,
 "countries": [
 "Россия"
@@ -22381,7 +22439,12 @@
 "year": "2008",
 "ys": 2008,
 "desc": "Из списка любимых фильмов Дани.",
-"src": [],
+"src": [
+[
+"@artemgeenko",
+"https://www.instagram.com/reel/DfHlRXwA1V3/"
+]
+],
 "check": false,
 "countries": [
 "Россия"
@@ -23393,5 +23456,1355 @@
 ],
 "shot": "Фильмы/Screenshot 2026-09-05 at 14.39.28",
 "acc": "Ответы на мою сторис"
+},
+{
+"id": 965,
+"type": "film",
+"mention": false,
+"ru": "Небеса обетованные",
+"orig": "",
+"creator": "Эльдар Рязанов",
+"genres": [
+"трагикомедия"
+],
+"wiki": "ru:Небеса обетованные",
+"year": "1991",
+"ys": 1991,
+"desc": "Из подборки культового российского кино 90-х.",
+"src": [
+[
+"@achtopotv",
+"https://www.instagram.com/p/DA_BnZ4sRKB/"
+]
+],
+"check": false,
+"countries": [
+"Россия"
+],
+"shot": "",
+"acc": ""
+},
+{
+"id": 966,
+"type": "film",
+"mention": false,
+"ru": "Окно в Париж",
+"orig": "",
+"creator": "Юрий Мамин",
+"genres": [
+"комедия",
+"фантастика"
+],
+"wiki": "ru:Окно в Париж",
+"year": "1993",
+"ys": 1993,
+"desc": "Из подборки культового российского кино 90-х.",
+"src": [
+[
+"@achtopotv",
+"https://www.instagram.com/p/DA_BnZ4sRKB/"
+]
+],
+"check": false,
+"countries": [
+"Россия"
+],
+"shot": "",
+"acc": ""
+},
+{
+"id": 967,
+"type": "film",
+"mention": false,
+"ru": "Бедная Саша",
+"orig": "",
+"creator": "Тигран Кеосаян",
+"genres": [
+"комедия"
+],
+"wiki": "ru:Бедная Саша",
+"year": "1997",
+"ys": 1997,
+"desc": "Из подборки культового российского кино 90-х.",
+"src": [
+[
+"@achtopotv",
+"https://www.instagram.com/p/DA_BnZ4sRKB/"
+]
+],
+"check": false,
+"countries": [
+"Россия"
+],
+"shot": "",
+"acc": ""
+},
+{
+"id": 968,
+"type": "film",
+"mention": false,
+"ru": "Американская дочь",
+"orig": "",
+"creator": "Карен Шахназаров",
+"genres": [
+"драма",
+"комедия"
+],
+"wiki": "ru:Американская дочь",
+"year": "1995",
+"ys": 1995,
+"desc": "Из подборки культового российского кино 90-х.",
+"src": [
+[
+"@achtopotv",
+"https://www.instagram.com/p/DA_BnZ4sRKB/"
+]
+],
+"check": false,
+"countries": [
+"Россия"
+],
+"shot": "",
+"acc": ""
+},
+{
+"id": 969,
+"type": "film",
+"mention": false,
+"ru": "Брат",
+"orig": "",
+"creator": "Алексей Балабанов",
+"genres": [
+"криминал",
+"драма"
+],
+"wiki": "ru:Брат (фильм)",
+"year": "1997",
+"ys": 1997,
+"desc": "Из подборки культового российского кино 90-х.",
+"src": [
+[
+"@achtopotv",
+"https://www.instagram.com/p/DA_BnZ4sRKB/"
+]
+],
+"check": false,
+"countries": [
+"Россия"
+],
+"shot": "",
+"acc": ""
+},
+{
+"id": 970,
+"type": "film",
+"mention": false,
+"ru": "Ширли-мырли",
+"orig": "",
+"creator": "Владимир Меньшов",
+"genres": [
+"комедия"
+],
+"wiki": "ru:Ширли-мырли",
+"year": "1995",
+"ys": 1995,
+"desc": "Из подборки культового российского кино 90-х.",
+"src": [
+[
+"@achtopotv",
+"https://www.instagram.com/p/DA_BnZ4sRKB/"
+]
+],
+"check": false,
+"countries": [
+"Россия"
+],
+"shot": "",
+"acc": ""
+},
+{
+"id": 971,
+"type": "film",
+"mention": false,
+"ru": "Утомлённые солнцем",
+"orig": "",
+"creator": "Никита Михалков",
+"genres": [
+"драма"
+],
+"wiki": "ru:Утомлённые солнцем",
+"year": "1994",
+"ys": 1994,
+"desc": "Из подборки культового российского кино 90-х.",
+"src": [
+[
+"@achtopotv",
+"https://www.instagram.com/p/DA_BnZ4sRKB/"
+]
+],
+"check": false,
+"countries": [
+"Россия"
+],
+"shot": "",
+"acc": ""
+},
+{
+"id": 972,
+"type": "film",
+"mention": false,
+"ru": "Вор",
+"orig": "",
+"creator": "Павел Чухрай",
+"genres": [
+"драма"
+],
+"wiki": "ru:Вор (фильм, 1997)",
+"year": "1997",
+"ys": 1997,
+"desc": "Из подборки культового российского кино 90-х.",
+"src": [
+[
+"@achtopotv",
+"https://www.instagram.com/p/DA_BnZ4sRKB/"
+]
+],
+"check": false,
+"countries": [
+"Россия"
+],
+"shot": "",
+"acc": ""
+},
+{
+"id": 973,
+"type": "film",
+"mention": false,
+"ru": "Ты у меня одна",
+"orig": "",
+"creator": "Дмитрий Астрахан",
+"genres": [
+"мелодрама"
+],
+"wiki": "ru:Ты у меня одна",
+"year": "1993",
+"ys": 1993,
+"desc": "Из подборки культового российского кино 90-х.",
+"src": [
+[
+"@achtopotv",
+"https://www.instagram.com/p/DA_BnZ4sRKB/"
+]
+],
+"check": false,
+"countries": [
+"Россия"
+],
+"shot": "",
+"acc": ""
+},
+{
+"id": 974,
+"type": "film",
+"mention": false,
+"ru": "Сирота казанская",
+"orig": "",
+"creator": "Владимир Машков",
+"genres": [
+"комедия",
+"мелодрама"
+],
+"wiki": "ru:Сирота казанская (фильм)",
+"year": "1997",
+"ys": 1997,
+"desc": "Из подборки культового российского кино 90-х.",
+"src": [
+[
+"@achtopotv",
+"https://www.instagram.com/p/DA_BnZ4sRKB/"
+]
+],
+"check": false,
+"countries": [
+"Россия"
+],
+"shot": "",
+"acc": ""
+},
+{
+"id": 975,
+"type": "film",
+"mention": false,
+"ru": "Как Витька Чеснок вёз Лёху Штыря в дом инвалидов",
+"orig": "",
+"creator": "Александр Хант",
+"genres": [
+"драма",
+"роуд-муви"
+],
+"wiki": "ru:Как Витька Чеснок вёз Лёху Штыря в дом инвалидов",
+"year": "2017",
+"ys": 2017,
+"desc": "Из ролика «годовой запас талантливого российского кино»: режиссёр и его проект, снятый в России.",
+"src": [
+[
+"@artemgeenko",
+"https://www.instagram.com/reel/DfHlRXwA1V3/"
+]
+],
+"check": false,
+"countries": [
+"Россия"
+],
+"shot": "",
+"acc": ""
+},
+{
+"id": 976,
+"type": "film",
+"mention": false,
+"ru": "Казнь",
+"orig": "",
+"creator": "Ладо Кватания",
+"genres": [
+"триллер",
+"драма"
+],
+"wiki": "ru:Казнь (фильм, 2021)",
+"year": "2021",
+"ys": 2021,
+"desc": "Из ролика «годовой запас талантливого российского кино»: режиссёр и его проект, снятый в России.",
+"src": [
+[
+"@artemgeenko",
+"https://www.instagram.com/reel/DfHlRXwA1V3/"
+]
+],
+"check": false,
+"countries": [
+"Россия"
+],
+"shot": "",
+"acc": ""
+},
+{
+"id": 977,
+"type": "series",
+"mention": false,
+"ru": "Звоните ДиКаприо!",
+"orig": "",
+"creator": "Жора Крыжовников",
+"genres": [
+"драма",
+"комедия"
+],
+"wiki": "ru:Звоните ДиКаприо!",
+"year": "2018",
+"ys": 2018,
+"desc": "Из ролика «годовой запас талантливого российского кино»: режиссёр и его проект, снятый в России.",
+"src": [
+[
+"@artemgeenko",
+"https://www.instagram.com/reel/DfHlRXwA1V3/"
+]
+],
+"check": false,
+"countries": [
+"Россия"
+],
+"shot": "",
+"acc": ""
+},
+{
+"id": 978,
+"type": "film",
+"mention": false,
+"ru": "Русский ковчег",
+"orig": "",
+"creator": "Александр Сокуров",
+"genres": [
+"драма",
+"история"
+],
+"wiki": "ru:Русский ковчег",
+"year": "2002",
+"ys": 2002,
+"desc": "Из ролика «годовой запас талантливого российского кино»: режиссёр и его проект, снятый в России.",
+"src": [
+[
+"@artemgeenko",
+"https://www.instagram.com/reel/DfHlRXwA1V3/"
+]
+],
+"check": false,
+"countries": [
+"Россия"
+],
+"shot": "",
+"acc": ""
+},
+{
+"id": 979,
+"type": "series",
+"mention": false,
+"ru": "Чёрная весна",
+"orig": "",
+"creator": "Любовь Львова, Сергей Тарамаев",
+"genres": [
+"драма",
+"детектив"
+],
+"wiki": "ru:Чёрная весна",
+"year": "2022",
+"ys": 2022,
+"desc": "Из ролика «годовой запас талантливого российского кино»: режиссёр и его проект, снятый в России.",
+"src": [
+[
+"@artemgeenko",
+"https://www.instagram.com/reel/DfHlRXwA1V3/"
+]
+],
+"check": false,
+"countries": [
+"Россия"
+],
+"shot": "",
+"acc": ""
+},
+{
+"id": 980,
+"type": "film",
+"mention": false,
+"ru": "Каникулы",
+"orig": "",
+"creator": "Анна Кузнецова",
+"genres": [
+"комедия",
+"драма"
+],
+"wiki": "",
+"year": "2025",
+"ys": 2025,
+"desc": "Из ролика «годовой запас талантливого российского кино»: режиссёр и его проект, снятый в России. Год уточнить.",
+"src": [
+[
+"@artemgeenko",
+"https://www.instagram.com/reel/DfHlRXwA1V3/"
+]
+],
+"check": true,
+"countries": [
+"Россия"
+],
+"shot": "",
+"acc": ""
+},
+{
+"id": 981,
+"type": "series",
+"mention": false,
+"ru": "Немцы",
+"orig": "",
+"creator": "Стас Иванов",
+"genres": [
+"драма",
+"триллер"
+],
+"wiki": "ru:Немцы (телесериал)",
+"year": "2021",
+"ys": 2021,
+"desc": "Из ролика «годовой запас талантливого российского кино»: режиссёр и его проект, снятый в России.",
+"src": [
+[
+"@artemgeenko",
+"https://www.instagram.com/reel/DfHlRXwA1V3/"
+]
+],
+"check": false,
+"countries": [
+"Россия"
+],
+"shot": "",
+"acc": ""
+},
+{
+"id": 982,
+"type": "series",
+"mention": false,
+"ru": "ЮЗЗЗ",
+"orig": "",
+"creator": "Стас Иванов",
+"genres": [
+"драма",
+"криминал"
+],
+"wiki": "",
+"year": "2024",
+"ys": 2024,
+"desc": "Из ролика «годовой запас талантливого российского кино»: режиссёр и его проект, снятый в России.",
+"src": [
+[
+"@artemgeenko",
+"https://www.instagram.com/reel/DfHlRXwA1V3/"
+]
+],
+"check": false,
+"countries": [
+"Россия"
+],
+"shot": "",
+"acc": ""
+},
+{
+"id": 983,
+"type": "film",
+"mention": false,
+"ru": "Пророк. История Александра Пушкина",
+"orig": "",
+"creator": "Феликс Умаров",
+"genres": [
+"биография",
+"мюзикл"
+],
+"wiki": "",
+"year": "2025",
+"ys": 2025,
+"desc": "Из ролика «годовой запас талантливого российского кино»: режиссёр и его проект, снятый в России.",
+"src": [
+[
+"@artemgeenko",
+"https://www.instagram.com/reel/DfHlRXwA1V3/"
+]
+],
+"check": false,
+"countries": [
+"Россия"
+],
+"shot": "",
+"acc": ""
+},
+{
+"id": 984,
+"type": "series",
+"mention": false,
+"ru": "Монастырь",
+"orig": "",
+"creator": "Александр Молочников",
+"genres": [
+"драма"
+],
+"wiki": "ru:Монастырь (телесериал)",
+"year": "2022",
+"ys": 2022,
+"desc": "Из ролика «годовой запас талантливого российского кино»: режиссёр и его проект, снятый в России.",
+"src": [
+[
+"@artemgeenko",
+"https://www.instagram.com/reel/DfHlRXwA1V3/"
+]
+],
+"check": false,
+"countries": [
+"Россия"
+],
+"shot": "",
+"acc": ""
+},
+{
+"id": 985,
+"type": "film",
+"mention": false,
+"ru": "Дылда",
+"orig": "",
+"creator": "Кантемир Балагов",
+"genres": [
+"драма"
+],
+"wiki": "ru:Дылда (фильм)",
+"year": "2019",
+"ys": 2019,
+"desc": "Из ролика «годовой запас талантливого российского кино»: режиссёр и его проект, снятый в России.",
+"src": [
+[
+"@artemgeenko",
+"https://www.instagram.com/reel/DfHlRXwA1V3/"
+]
+],
+"check": false,
+"countries": [
+"Россия"
+],
+"shot": "",
+"acc": ""
+},
+{
+"id": 986,
+"type": "film",
+"mention": false,
+"ru": "Котя",
+"orig": "",
+"creator": "Даша Лебедева",
+"genres": [
+"драма"
+],
+"wiki": "",
+"year": "2023",
+"ys": 2023,
+"desc": "Из ролика «годовой запас талантливого российского кино»: режиссёр и его проект, снятый в России. Год уточнить.",
+"src": [
+[
+"@artemgeenko",
+"https://www.instagram.com/reel/DfHlRXwA1V3/"
+]
+],
+"check": true,
+"countries": [
+"Россия"
+],
+"shot": "",
+"acc": ""
+},
+{
+"id": 987,
+"type": "film",
+"mention": false,
+"ru": "Сводишь с ума",
+"orig": "",
+"creator": "Даша Лебедева",
+"genres": [
+"комедия",
+"мелодрама"
+],
+"wiki": "",
+"year": "2025",
+"ys": 2025,
+"desc": "Из ролика «годовой запас талантливого российского кино»: режиссёр и его проект, снятый в России. Год уточнить.",
+"src": [
+[
+"@artemgeenko",
+"https://www.instagram.com/reel/DfHlRXwA1V3/"
+]
+],
+"check": true,
+"countries": [
+"Россия"
+],
+"shot": "",
+"acc": ""
+},
+{
+"id": 988,
+"type": "film",
+"mention": false,
+"ru": "Девочки учатся бриться",
+"orig": "",
+"creator": "Оля Панкратова",
+"genres": [
+"драма"
+],
+"wiki": "",
+"year": "",
+"ys": null,
+"desc": "Из ролика «годовой запас талантливого российского кино»: режиссёр и его проект, снятый в России. Год уточнить.",
+"src": [
+[
+"@artemgeenko",
+"https://www.instagram.com/reel/DfHlRXwA1V3/"
+]
+],
+"check": true,
+"countries": [
+"Россия"
+],
+"shot": "",
+"acc": ""
+},
+{
+"id": 989,
+"type": "film",
+"mention": false,
+"ru": "Верность",
+"orig": "",
+"creator": "Нигина Сайфуллаева",
+"genres": [
+"драма"
+],
+"wiki": "ru:Верность (фильм, 2019)",
+"year": "2019",
+"ys": 2019,
+"desc": "Из ролика «годовой запас талантливого российского кино»: режиссёр и его проект, снятый в России.",
+"src": [
+[
+"@artemgeenko",
+"https://www.instagram.com/reel/DfHlRXwA1V3/"
+]
+],
+"check": false,
+"countries": [
+"Россия"
+],
+"shot": "",
+"acc": ""
+},
+{
+"id": 990,
+"type": "film",
+"mention": false,
+"ru": "Хардкор",
+"orig": "Hardcore Henry",
+"creator": "Илья Найшуллер",
+"genres": [
+"боевик",
+"фантастика"
+],
+"wiki": "ru:Хардкор (фильм)",
+"year": "2015",
+"ys": 2015,
+"desc": "Из ролика «годовой запас талантливого российского кино»: режиссёр и его проект, снятый в России.",
+"src": [
+[
+"@artemgeenko",
+"https://www.instagram.com/reel/DfHlRXwA1V3/"
+]
+],
+"check": false,
+"countries": [
+"Россия",
+"США"
+],
+"shot": "",
+"acc": ""
+},
+{
+"id": 991,
+"type": "film",
+"mention": false,
+"ru": "Главы государств",
+"orig": "Heads of State",
+"creator": "Илья Найшуллер",
+"genres": [
+"боевик",
+"комедия"
+],
+"wiki": "en:Heads of State (film)",
+"year": "2025",
+"ys": 2025,
+"desc": "Из ролика «годовой запас талантливого российского кино»: режиссёр и его проект, снятый в России.",
+"src": [
+[
+"@artemgeenko",
+"https://www.instagram.com/reel/DfHlRXwA1V3/"
+]
+],
+"check": false,
+"countries": [
+"США"
+],
+"shot": "",
+"acc": ""
+},
+{
+"id": 992,
+"type": "film",
+"mention": false,
+"ru": "Здесь был Юра",
+"orig": "",
+"creator": "Сергей Малкин",
+"genres": [
+"драма",
+"комедия"
+],
+"wiki": "",
+"year": "2023",
+"ys": 2023,
+"desc": "Из ролика «годовой запас талантливого российского кино»: режиссёр и его проект, снятый в России.",
+"src": [
+[
+"@artemgeenko",
+"https://www.instagram.com/reel/DfHlRXwA1V3/"
+]
+],
+"check": false,
+"countries": [
+"Россия"
+],
+"shot": "",
+"acc": ""
+},
+{
+"id": 993,
+"type": "film",
+"mention": false,
+"ru": "Конференция",
+"orig": "",
+"creator": "Иван И. Твердовский",
+"genres": [
+"драма"
+],
+"wiki": "ru:Конференция (фильм)",
+"year": "2020",
+"ys": 2020,
+"desc": "Из ролика «годовой запас талантливого российского кино»: режиссёр и его проект, снятый в России.",
+"src": [
+[
+"@artemgeenko",
+"https://www.instagram.com/reel/DfHlRXwA1V3/"
+]
+],
+"check": false,
+"countries": [
+"Россия"
+],
+"shot": "",
+"acc": ""
+},
+{
+"id": 994,
+"type": "film",
+"mention": false,
+"ru": "Юг",
+"orig": "",
+"creator": "Иван Соснин",
+"genres": [
+"драма"
+],
+"wiki": "",
+"year": "",
+"ys": null,
+"desc": "Из ролика «годовой запас талантливого российского кино»: режиссёр и его проект, снятый в России. Год уточнить.",
+"src": [
+[
+"@artemgeenko",
+"https://www.instagram.com/reel/DfHlRXwA1V3/"
+]
+],
+"check": true,
+"countries": [
+"Россия"
+],
+"shot": "",
+"acc": ""
+},
+{
+"id": 995,
+"type": "film",
+"mention": false,
+"ru": "Лермонтов",
+"orig": "",
+"creator": "Бакур Бакурадзе",
+"genres": [
+"биография",
+"драма"
+],
+"wiki": "",
+"year": "2025",
+"ys": 2025,
+"desc": "Из ролика «годовой запас талантливого российского кино»: режиссёр и его проект, снятый в России.",
+"src": [
+[
+"@artemgeenko",
+"https://www.instagram.com/reel/DfHlRXwA1V3/"
+]
+],
+"check": false,
+"countries": [
+"Россия"
+],
+"shot": "",
+"acc": ""
+},
+{
+"id": 996,
+"type": "film",
+"mention": false,
+"ru": "Плотник",
+"orig": "",
+"creator": "Авдотья Смирнова",
+"genres": [
+"драма"
+],
+"wiki": "",
+"year": "",
+"ys": null,
+"desc": "Из ролика «годовой запас талантливого российского кино»: режиссёр и его проект, снятый в России. Год уточнить.",
+"src": [
+[
+"@artemgeenko",
+"https://www.instagram.com/reel/DfHlRXwA1V3/"
+]
+],
+"check": true,
+"countries": [
+"Россия"
+],
+"shot": "",
+"acc": ""
+},
+{
+"id": 997,
+"type": "film",
+"mention": false,
+"ru": "За нас с вами",
+"orig": "",
+"creator": "Андрей Смирнов",
+"genres": [
+"драма"
+],
+"wiki": "",
+"year": "2024",
+"ys": 2024,
+"desc": "Из ролика «годовой запас талантливого российского кино»: режиссёр и его проект, снятый в России.",
+"src": [
+[
+"@artemgeenko",
+"https://www.instagram.com/reel/DfHlRXwA1V3/"
+]
+],
+"check": false,
+"countries": [
+"Россия"
+],
+"shot": "",
+"acc": ""
+},
+{
+"id": 998,
+"type": "film",
+"mention": false,
+"ru": "Просто человек",
+"orig": "",
+"creator": "Яна Климова-Юсупова",
+"genres": [
+"драма"
+],
+"wiki": "",
+"year": "",
+"ys": null,
+"desc": "Из ролика «годовой запас талантливого российского кино»: режиссёр и его проект, снятый в России. Год уточнить.",
+"src": [
+[
+"@artemgeenko",
+"https://www.instagram.com/reel/DfHlRXwA1V3/"
+]
+],
+"check": true,
+"countries": [
+"Россия"
+],
+"shot": "",
+"acc": ""
+},
+{
+"id": 999,
+"type": "film",
+"mention": false,
+"ru": "Картины дружеских связей",
+"orig": "",
+"creator": "Соня Райзман",
+"genres": [
+"комедия",
+"драма"
+],
+"wiki": "",
+"year": "2024",
+"ys": 2024,
+"desc": "Из ролика «годовой запас талантливого российского кино»: режиссёр и его проект, снятый в России.",
+"src": [
+[
+"@artemgeenko",
+"https://www.instagram.com/reel/DfHlRXwA1V3/"
+]
+],
+"check": false,
+"countries": [
+"Россия"
+],
+"shot": "",
+"acc": ""
+},
+{
+"id": 1000,
+"type": "film",
+"mention": false,
+"ru": "День рождения Сидни Люмета",
+"orig": "",
+"creator": "Рауль Гейдаров",
+"genres": [
+"драма"
+],
+"wiki": "",
+"year": "",
+"ys": null,
+"desc": "Из ролика «годовой запас талантливого российского кино»: режиссёр и его проект, снятый в России. Год уточнить.",
+"src": [
+[
+"@artemgeenko",
+"https://www.instagram.com/reel/DfHlRXwA1V3/"
+]
+],
+"check": true,
+"countries": [
+"Россия"
+],
+"shot": "",
+"acc": ""
+},
+{
+"id": 1001,
+"type": "series",
+"mention": false,
+"ru": "Коммерсант",
+"orig": "",
+"creator": "Фёдор и Никита Кравчуки",
+"genres": [
+"драма",
+"история"
+],
+"wiki": "",
+"year": "2025",
+"ys": 2025,
+"desc": "Из ролика «годовой запас талантливого российского кино»: режиссёр и его проект, снятый в России.",
+"src": [
+[
+"@artemgeenko",
+"https://www.instagram.com/reel/DfHlRXwA1V3/"
+]
+],
+"check": false,
+"countries": [
+"Россия"
+],
+"shot": "",
+"acc": ""
+},
+{
+"id": 1002,
+"type": "film",
+"mention": false,
+"ru": "Папа, сдохни",
+"orig": "",
+"creator": "Кирилл Соколов",
+"genres": [
+"триллер",
+"комедия"
+],
+"wiki": "ru:Папа, сдохни",
+"year": "2018",
+"ys": 2018,
+"desc": "Из ролика «годовой запас талантливого российского кино»: режиссёр и его проект, снятый в России.",
+"src": [
+[
+"@artemgeenko",
+"https://www.instagram.com/reel/DfHlRXwA1V3/"
+]
+],
+"check": false,
+"countries": [
+"Россия"
+],
+"shot": "",
+"acc": ""
+},
+{
+"id": 1003,
+"type": "film",
+"mention": false,
+"ru": "Фрау",
+"orig": "",
+"creator": "Любовь Мульменко",
+"genres": [
+"драма",
+"комедия"
+],
+"wiki": "",
+"year": "2023",
+"ys": 2023,
+"desc": "Из ролика «годовой запас талантливого российского кино»: режиссёр и его проект, снятый в России.",
+"src": [
+[
+"@artemgeenko",
+"https://www.instagram.com/reel/DfHlRXwA1V3/"
+]
+],
+"check": false,
+"countries": [
+"Россия"
+],
+"shot": "",
+"acc": ""
+},
+{
+"id": 1004,
+"type": "series",
+"mention": false,
+"ru": "Свет",
+"orig": "",
+"creator": "Антон Коломеец",
+"genres": [
+"драма"
+],
+"wiki": "",
+"year": "",
+"ys": null,
+"desc": "Из ролика «годовой запас талантливого российского кино»: режиссёр и его проект, снятый в России. Год уточнить.",
+"src": [
+[
+"@artemgeenko",
+"https://www.instagram.com/reel/DfHlRXwA1V3/"
+]
+],
+"check": true,
+"countries": [
+"Россия"
+],
+"shot": "",
+"acc": ""
+},
+{
+"id": 1005,
+"type": "film",
+"mention": false,
+"ru": "Кентавр",
+"orig": "",
+"creator": "Кирилл Кемниц",
+"genres": [
+"боевик",
+"драма"
+],
+"wiki": "",
+"year": "2023",
+"ys": 2023,
+"desc": "Из ролика «годовой запас талантливого российского кино»: режиссёр и его проект, снятый в России.",
+"src": [
+[
+"@artemgeenko",
+"https://www.instagram.com/reel/DfHlRXwA1V3/"
+]
+],
+"check": false,
+"countries": [
+"Россия"
+],
+"shot": "",
+"acc": ""
+},
+{
+"id": 1006,
+"type": "film",
+"mention": false,
+"ru": "Бешенство",
+"orig": "",
+"creator": "Дмитрий Дьяченко",
+"genres": [
+"триллер",
+"ужасы"
+],
+"wiki": "ru:Бешенство (фильм, 2022)",
+"year": "2022",
+"ys": 2022,
+"desc": "Из ролика «годовой запас талантливого российского кино»: режиссёр и его проект, снятый в России.",
+"src": [
+[
+"@artemgeenko",
+"https://www.instagram.com/reel/DfHlRXwA1V3/"
+]
+],
+"check": false,
+"countries": [
+"Россия"
+],
+"shot": "",
+"acc": ""
+},
+{
+"id": 1007,
+"type": "film",
+"mention": false,
+"ru": "Мира",
+"orig": "",
+"creator": "Дмитрий Киселёв",
+"genres": [
+"фантастика",
+"катастрофа"
+],
+"wiki": "ru:Мира (фильм)",
+"year": "2022",
+"ys": 2022,
+"desc": "Из ролика «годовой запас талантливого российского кино»: режиссёр и его проект, снятый в России.",
+"src": [
+[
+"@artemgeenko",
+"https://www.instagram.com/reel/DfHlRXwA1V3/"
+]
+],
+"check": false,
+"countries": [
+"Россия"
+],
+"shot": "",
+"acc": ""
+},
+{
+"id": 1008,
+"type": "film",
+"mention": false,
+"ru": "Человек из Подольска",
+"orig": "",
+"creator": "Семён Серзин",
+"genres": [
+"комедия",
+"драма"
+],
+"wiki": "ru:Человек из Подольска (фильм)",
+"year": "2020",
+"ys": 2020,
+"desc": "Из ролика «годовой запас талантливого российского кино»: режиссёр и его проект, снятый в России.",
+"src": [
+[
+"@artemgeenko",
+"https://www.instagram.com/reel/DfHlRXwA1V3/"
+]
+],
+"check": false,
+"countries": [
+"Россия"
+],
+"shot": "",
+"acc": ""
+},
+{
+"id": 1009,
+"type": "film",
+"mention": false,
+"ru": "Экспресс",
+"orig": "",
+"creator": "Руслан Братов",
+"genres": [
+"драма"
+],
+"wiki": "",
+"year": "2025",
+"ys": 2025,
+"desc": "Из ролика «годовой запас талантливого российского кино»: режиссёр и его проект, снятый в России.",
+"src": [
+[
+"@artemgeenko",
+"https://www.instagram.com/reel/DfHlRXwA1V3/"
+]
+],
+"check": false,
+"countries": [
+"Россия"
+],
+"shot": "",
+"acc": ""
+},
+{
+"id": 1010,
+"type": "film",
+"mention": false,
+"ru": "Разжимая кулаки",
+"orig": "",
+"creator": "Кира Коваленко",
+"genres": [
+"драма"
+],
+"wiki": "ru:Разжимая кулаки",
+"year": "2021",
+"ys": 2021,
+"desc": "Из ролика «годовой запас талантливого российского кино»: режиссёр и его проект, снятый в России.",
+"src": [
+[
+"@artemgeenko",
+"https://www.instagram.com/reel/DfHlRXwA1V3/"
+]
+],
+"check": false,
+"countries": [
+"Россия"
+],
+"shot": "",
+"acc": ""
+},
+{
+"id": 1011,
+"type": "book",
+"mention": false,
+"ru": "Путешествие на «Брендане»",
+"orig": "The Brendan Voyage",
+"creator": "Тим Северин",
+"genres": [
+"нон-фикшн",
+"путешествия"
+],
+"wiki": "en:The Brendan Voyage",
+"year": "1978",
+"ys": 1978,
+"desc": "Подборка «8 книг на Рождественский пост».",
+"src": [
+[
+"@antipa_press",
+"https://www.instagram.com/p/C0O0YvKI_cF/"
+]
+],
+"check": false,
+"countries": [
+"Великобритания"
+],
+"shot": "",
+"acc": ""
+},
+{
+"id": 1012,
+"type": "book",
+"mention": false,
+"ru": "Ветхий Завет",
+"orig": "",
+"creator": "",
+"genres": [
+"религия"
+],
+"wiki": "ru:Ветхий Завет",
+"year": "",
+"ys": null,
+"desc": "Подборка «8 книг на Рождественский пост».",
+"src": [
+[
+"@antipa_press",
+"https://www.instagram.com/p/C0O0YvKI_cF/"
+]
+],
+"check": false,
+"countries": [],
+"shot": "",
+"acc": ""
+},
+{
+"id": 1013,
+"type": "film",
+"mention": false,
+"ru": "Мастер и Маргарита",
+"orig": "",
+"creator": "Михаил Локшин",
+"genres": [
+"фэнтези",
+"драма"
+],
+"wiki": "ru:Мастер и Маргарита (фильм, 2024)",
+"year": "2024",
+"ys": 2024,
+"desc": "Из ролика «годовой запас талантливого российского кино»: режиссёр и его проект, снятый в России.",
+"src": [
+[
+"@artemgeenko",
+"https://www.instagram.com/reel/DfHlRXwA1V3/"
+]
+],
+"check": false,
+"countries": [
+"Россия"
+],
+"shot": "",
+"acc": ""
 }
 ]
